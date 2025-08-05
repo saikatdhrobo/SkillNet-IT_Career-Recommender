@@ -1,0 +1,146 @@
+{
+  "role": "Technical Writer",
+  "top_skills": [
+    "Technical Documentation",
+    "Information Architecture",
+    "Version Control (Git)",
+    "API Documentation",
+    "Markdown/HTML/CSS",
+    "Tool Proficiency (MadCap Flare, RoboHelp)"
+  ],
+  "learning_resources": [
+    {
+      "title": "Technical Writing Courses",
+      "url": "https://www.coursera.org/specializations/technical-writing"
+    },
+    {
+      "title": "Technical Writing for Developers",
+      "url": "https://developers.google.com/tech-writing"
+    },
+    {
+      "title": "API Technical Writing",
+      "url": "https://www.udemy.com/course/api-technical-writing/"
+    },
+    {
+      "title": "Writing in the Sciences (Stanford)",
+      "url": "https://online.stanford.edu/courses/som-y0010-writing-sciences"
+    },
+    {
+      "title": "Git and GitHub for Writers",
+      "url": "https://www.udemy.com/course/git-and-github-for-writers/"
+    }
+  ],
+  "projects": [
+    "Write end-to-end documentation for a web application",
+    "Create a user manual for a hardware or IoT product",
+    "Develop internal documentation for onboarding engineers",
+    "Document a REST API using Swagger or Postman",
+    "Build a documentation site using MkDocs or Docusaurus"
+  ],
+  "certifications": [
+    "Certified Professional Technical Communicator (CPTC)",
+    "Google Developer Technical Writing Certification",
+    "Udemy Certificate in API Technical Writing",
+    "Coursera Technical Writing Specialization",
+    "Society for Technical Communication Membership"
+  ],
+  "tools_and_soft_skills": {
+    "technical": [
+      "Markdown, HTML, CSS",
+      "Git & GitHub",
+      "Confluence, Notion, or SharePoint",
+      "MadCap Flare, RoboHelp, FrameMaker",
+      "API Tools (Swagger, Postman)",
+      "Static Site Generators (MkDocs, Docusaurus)",
+      "Jira, Trello, Asana"
+    ],
+    "soft": [
+      "Clear and Concise Writing",
+      "User Empathy",
+      "Attention to Detail",
+      "Collaboration with SMEs",
+      "Curiosity and Research Skills",
+      "Time Management"
+    ]
+  },
+  "mentorship_and_community": [
+    "Join Write the Docs community",
+    "Engage in STC (Society for Technical Communication)",
+    "Follow tech writers on LinkedIn and Medium",
+    "Participate in open-source projects to document APIs",
+    "Attend tech writing meetups or virtual workshops",
+    "Review and critique documentation on GitHub"
+  ],
+  "weekly_plan": [
+    {
+      "week": 1,
+      "focus": "Foundations of Technical Writing",
+      "tasks": [
+        "Understand audiences and purpose",
+        "Study document types (manuals, guides, READMEs)",
+        "Practice writing clear and concise sentences"
+      ]
+    },
+    {
+      "week": 2,
+      "focus": "Tools and Workflow",
+      "tasks": [
+        "Learn Markdown and Git basics",
+        "Set up a documentation repo on GitHub",
+        "Explore Confluence or similar documentation tools"
+      ]
+    },
+    {
+      "week": 3,
+      "focus": "Information Architecture",
+      "tasks": [
+        "Create a content plan or structure",
+        "Build a style guide or follow existing ones",
+        "Organize a documentation project with ToC"
+      ]
+    },
+    {
+      "week": 4,
+      "focus": "API Documentation",
+      "tasks": [
+        "Understand REST APIs and endpoints",
+        "Document a sample API using Swagger",
+        "Include examples, responses, and authentication steps"
+      ]
+    },
+    {
+      "week": 5,
+      "focus": "Publishing and Feedback",
+      "tasks": [
+        "Build a doc site with MkDocs or Docusaurus",
+        "Request peer reviews or SME input",
+        "Iterate and improve based on feedback"
+      ]
+    },
+    {
+      "week": 6,
+      "focus": "Advanced Topics & Portfolio",
+      "tasks": [
+        "Write tutorials or how-to guides for complex systems",
+        "Contribute to open-source documentation",
+        "Build an online portfolio of your work"
+      ]
+    }
+  ],
+  "related_roles": [
+    "UX Writer",
+    "Content Strategist",
+    "Developer Advocate",
+    "Instructional Designer",
+    "Product Documentation Specialist"
+  ],
+  "tips_and_motivation": [
+    "Write for clarity — avoid jargon unless necessary",
+    "Always keep the end-user in mind",
+    "Collaborate closely with developers and designers",
+    "Maintain a personal style guide or checklist",
+    "Document your own projects for practice",
+    "Keep learning — tools and formats change constantly",
+    "Your documentation can make or break the user experience"
+  ]
+}

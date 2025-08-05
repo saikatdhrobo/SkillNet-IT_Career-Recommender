@@ -1,0 +1,144 @@
+{
+  "role": "Application Support Engineer",
+  "top_skills": [
+    "Incident Management",
+    "Application Debugging and Troubleshooting",
+    "Log Analysis",
+    "Basic Scripting (Shell/Python/PowerShell)",
+    "Monitoring Tools (e.g., New Relic, Nagios)",
+    "SQL for Data Querying"
+  ],
+  "learning_resources": [
+    {
+      "title": "Technical Support Fundamentals",
+      "url": "https://www.coursera.org/learn/technical-support-fundamentals"
+    },
+    {
+      "title": "Application Support Engineering Guide",
+      "url": "https://www.udemy.com/course/application-support-engineering/"
+    },
+    {
+      "title": "Linux Command Line Basics",
+      "url": "https://www.udemy.com/course/linux-command-line/"
+    },
+    {
+      "title": "Monitoring and Observability 101",
+      "url": "https://www.datadoghq.com/resources/ebooks/monitoring-101/"
+    },
+    {
+      "title": "SQL for Beginners",
+      "url": "https://www.khanacademy.org/computing/computer-programming/sql"
+    }
+  ],
+  "projects": [
+    "Create a simulated incident response workflow",
+    "Set up and configure a monitoring tool for an application",
+    "Write shell scripts for basic log parsing and alerts",
+    "Develop an internal support knowledge base",
+    "Automate log rotation and alert notifications"
+  ],
+  "certifications": [
+    "ITIL Foundation Certification",
+    "Microsoft Certified: Azure Fundamentals",
+    "AWS Certified Cloud Practitioner",
+    "CompTIA A+",
+    "Google Associate Cloud Engineer"
+  ],
+  "tools_and_soft_skills": {
+    "technical": [
+      "Linux/Unix CLI",
+      "SQL (MySQL, PostgreSQL)",
+      "Basic Scripting (Python, Shell)",
+      "Monitoring Tools (New Relic, Splunk, Datadog)",
+      "Ticketing Systems (Jira, ServiceNow)",
+      "CI/CD Tools (Jenkins, GitLab CI)"
+    ],
+    "soft": [
+      "Problem Solving",
+      "Communication with Non-Technical Teams",
+      "Customer Support Mindset",
+      "Time Management",
+      "Analytical Thinking",
+      "Collaboration"
+    ]
+  },
+  "mentorship_and_community": [
+    "Join tech support communities on Reddit and Stack Overflow",
+    "Attend DevOps or SRE meetups and webinars",
+    "Follow incident management experts on LinkedIn",
+    "Contribute to support-related GitHub repos",
+    "Engage in internal or external support forums"
+  ],
+  "weekly_plan": [
+    {
+      "week": 1,
+      "focus": "Understanding the Application Ecosystem",
+      "tasks": [
+        "Explore client-server architecture and how apps are deployed",
+        "Review key components of production systems",
+        "Study common application logs and errors"
+      ]
+    },
+    {
+      "week": 2,
+      "focus": "Linux, Logs & Troubleshooting",
+      "tasks": [
+        "Learn basic Linux commands and file structures",
+        "Analyze sample logs and practice troubleshooting scenarios",
+        "Simulate server errors and recovery"
+      ]
+    },
+    {
+      "week": 3,
+      "focus": "Monitoring and Incident Management",
+      "tasks": [
+        "Set up alerts in a free-tier monitoring tool",
+        "Understand incident lifecycle (ITIL-based)",
+        "Create mock runbooks and escalation paths"
+      ]
+    },
+    {
+      "week": 4,
+      "focus": "Scripting and Automation Basics",
+      "tasks": [
+        "Write simple bash or Python scripts for support tasks",
+        "Automate health checks or log alerts",
+        "Practice parsing log files and generating reports"
+      ]
+    },
+    {
+      "week": 5,
+      "focus": "Ticketing and Documentation",
+      "tasks": [
+        "Practice writing effective support tickets",
+        "Organize incident logs and solutions into KB articles",
+        "Collaborate using tools like Confluence or Notion"
+      ]
+    },
+    {
+      "week": 6,
+      "focus": "Cloud, Scaling and Production Mindset",
+      "tasks": [
+        "Explore cloud-based deployments (AWS/GCP basics)",
+        "Understand high availability and failover concepts",
+        "Shadow a live support team (if possible) or simulate alerts"
+      ]
+    }
+  ],
+  "related_roles": [
+    "Site Reliability Engineer",
+    "DevOps Engineer",
+    "Technical Support Specialist",
+    "System Administrator",
+    "Production Support Engineer"
+  ],
+  "tips_and_motivation": [
+    "Think like the user — understand the pain point behind each issue",
+    "Logs are your best friend — learn to read them efficiently",
+    "Don’t panic in production — stay calm and follow the playbook",
+    "Always ask: Is this recurring? Can we automate a fix?",
+    "Communicate clearly with both tech and non-tech teams",
+    "Documentation today saves hours tomorrow",
+    "Stay proactive — anticipate problems before they arise"
+  ]
+}

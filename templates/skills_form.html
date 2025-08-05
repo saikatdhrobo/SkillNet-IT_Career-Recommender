@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills Assessment - IT Career Recommender</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo"><a href="/">Career Recommender</a></h1>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/roadmap_selector">Explore Careers</a></li>
+                <li><a href="/about">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="form-container">
+            <h1>🧠 Skills Assessment</h1>
+            <p>Rate your proficiency level in each skill area. Be honest about your current abilities to get the most accurate career recommendations.</p>
+            
+            <form id="skillsForm" method="POST" action="/preview">
+                <div class="skills-grid">
+                    {% for skill in skills %}
+                    <div class="skill-item">
+                        <label for="{{ skill.lower().replace(' ', '_') }}">{{ skill }}</label>
+                        <select name="{{ skill.lower().replace(' ', '_') }}" id="{{ skill.lower().replace(' ', '_') }}" required>
+                            <option value="">Select Level</option>
+                            {% for value, label in skill_levels.items() %}
+                            <option value="{{ value }}">{{ value }} - {{ label }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    {% endfor %}
+                </div>
+                
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" onclick="fillRandomSkills()">
+                        🎲 Fill Random Values (Demo)
+                    </button>
+                    <button type="submit" class="btn btn-primary">
+                        👀 Preview Assessment
+                    </button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 IT Career Recommender. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function fillRandomSkills() {
+            const selects = document.querySelectorAll('select');
+            selects.forEach(select => {
+                const randomValue = Math.floor(Math.random() * 8); // 0-7
+                select.value = randomValue;
+            });
+        }
+
+        // Form validation
+        document.getElementById('skillsForm').addEventListener('submit', function(e) {
+            const selects = document.querySelectorAll('select');
+            let allFilled = true;
+            
+            selects.forEach(select => {
+                if (!select.value) {
+                    allFilled = false;
+                    select.style.borderColor = '#e74c3c';
+                } else {
+                    select.style.borderColor = '#ddd';
+                }
+            });
+            
+            if (!allFilled) {
+                e.preventDefault();
+                alert('Please fill in all skill levels before proceeding.');
+            }
+        });
+    </script>
+</body>
+</html>

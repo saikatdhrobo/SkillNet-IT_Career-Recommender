@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Skills Preview - IT Career Recommender</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo"><a href="/">Career Recommender</a></h1>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="preview-container">
+            <h1>📊 Skills Assessment Preview</h1>
+            <p>Review your skill levels below. If everything looks correct, proceed to get your career recommendations.</p>
+            
+            <div class="preview-content">
+                <div class="skills-chart-container">
+                    <canvas id="skillsChart"></canvas>
+                </div>
+                
+                <div class="skills-table">
+                    <h3>Your Skill Levels</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Skill</th>
+                                <th>Level</th>
+                                <th>Description</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for skill, level in skill_data.items() %}
+                            <tr>
+                                <td>{{ skill }}</td>
+                                <td class="level-{{ level }}">{{ level }}</td>
+                                <td>{{ skill_levels[level] }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <form method="POST" action="/predict">
+                {% for skill, level in skill_data.items() %}
+                <input type="hidden" name="{{ skill.lower().replace(' ', '_') }}" value="{{ level }}" />
+                {% endfor %}
+                
+                <div class="form-actions">
+                    <a href="/skills" class="btn btn-secondary">← Edit Skills</a>
+                    <button type="submit" class="btn btn-primary" id="predictBtn">
+                        🚀 Get Career Recommendations
+                    </button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script>
+        const ctx = document.getElementById('skillsChart').getContext('2d');
+        const skillData = {{ skill_data | tojson }};
+        const skillNames = Object.keys(skillData);
+        const skillValues = Object.values(skillData);
+
+        new Chart(ctx, {
+            type: 'radar',
+            data: {
+                labels: skillNames,
+                datasets: [{
+                    label: 'Your Skills',
+                    data: skillValues,
+                    backgroundColor: 'rgba(54, 162, 235, 0.2)',
+                    borderColor: 'rgba(54, 162, 235, 1)',
+                    borderWidth: 2,
+                    pointBackgroundColor: 'rgba(54, 162, 235, 1)'
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    r: {
+                        beginAtZero: true,
+                        max: 7,
+                        ticks: {
+                            stepSize: 1
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                }
+            }
+        });
+
+        document.querySelector('form').addEventListener('submit', function(e) {
+            const predictBtn = document.getElementById('predictBtn');
+            predictBtn.innerHTML = '<span class="spinner"></span> Analyzing Skills...';
+            predictBtn.disabled = true;
+            return true;
+        });
+    </script>
+</body>
+</html>

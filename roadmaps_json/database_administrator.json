@@ -1,0 +1,146 @@
+{
+  "role": "Database Administrator",
+  "top_skills": [
+    "SQL Programming",
+    "Database Design and Modeling",
+    "Database Backup and Recovery",
+    "Performance Tuning",
+    "Security and Access Control",
+    "Disaster Recovery Planning"
+  ],
+  "learning_resources": [
+    {
+      "title": "SQL for Data Science",
+      "url": "https://www.coursera.org/learn/sql-for-data-science"
+    },
+    {
+      "title": "Database Management Essentials",
+      "url": "https://www.coursera.org/learn/database-management"
+    },
+    {
+      "title": "Relational Database Design",
+      "url": "https://www.udemy.com/course/database-design/"
+    },
+    {
+      "title": "Oracle DBA Learning Path",
+      "url": "https://learn.oracle.com/ols/home"
+    },
+    {
+      "title": "Microsoft SQL Server Tutorials",
+      "url": "https://learn.microsoft.com/en-us/sql/sql-server/"
+    }
+  ],
+  "projects": [
+    "Design a relational database for an e-commerce system",
+    "Implement a database backup and recovery plan",
+    "Build a database monitoring dashboard",
+    "Optimize slow queries in a large dataset",
+    "Create user access control system with roles and privileges"
+  ],
+  "certifications": [
+    "Oracle Database Administrator Certified Associate (OCA)",
+    "Microsoft Certified: Azure Database Administrator Associate",
+    "Google Cloud Certified: Professional Data Engineer",
+    "AWS Certified Database – Specialty",
+    "IBM Certified Database Administrator"
+  ],
+  "tools_and_soft_skills": {
+    "technical": [
+      "SQL (MySQL, PostgreSQL, SQL Server, Oracle)",
+      "PL/SQL or T-SQL",
+      "Database Monitoring Tools (Nagios, SolarWinds)",
+      "Backup Tools (RMAN, Bacula)",
+      "Shell Scripting",
+      "Linux/Windows Server Administration",
+      "Cloud Databases (Amazon RDS, Azure SQL, Google Cloud SQL)"
+    ],
+    "soft": [
+      "Attention to Detail",
+      "Problem Solving",
+      "Documentation Skills",
+      "Communication",
+      "Risk Management",
+      "Analytical Thinking"
+    ]
+  },
+  "mentorship_and_community": [
+    "Join DBA forums (e.g., DBATalk, Stack Overflow)",
+    "Follow database experts on LinkedIn and Twitter",
+    "Attend SQL Saturdays or database conferences",
+    "Contribute to open-source database projects",
+    "Participate in local tech meetups or webinars",
+    "Engage in peer code reviews and documentation"
+  ],
+  "weekly_plan": [
+    {
+      "week": 1,
+      "focus": "SQL Basics and Queries",
+      "tasks": [
+        "Learn basic SELECT, INSERT, UPDATE, DELETE",
+        "Practice joins, aggregates, and subqueries",
+        "Explore MySQL/PostgreSQL via local install or cloud"
+      ]
+    },
+    {
+      "week": 2,
+      "focus": "Database Design & Normalization",
+      "tasks": [
+        "Understand normalization forms (1NF to 3NF)",
+        "Design an ER diagram for a sample system",
+        "Translate design into physical schema"
+      ]
+    },
+    {
+      "week": 3,
+      "focus": "Stored Procedures and Indexing",
+      "tasks": [
+        "Write stored procedures and triggers",
+        "Understand use of indexes and when to use them",
+        "Analyze query plans"
+      ]
+    },
+    {
+      "week": 4,
+      "focus": "Backup, Recovery, and Security",
+      "tasks": [
+        "Set up automated backup scripts",
+        "Test restore procedures",
+        "Implement role-based access control"
+      ]
+    },
+    {
+      "week": 5,
+      "focus": "Monitoring and Optimization",
+      "tasks": [
+        "Set up monitoring tools (e.g., pgAdmin, MySQL Workbench)",
+        "Track performance metrics",
+        "Fix slow-running queries"
+      ]
+    },
+    {
+      "week": 6,
+      "focus": "Cloud and Advanced Topics",
+      "tasks": [
+        "Deploy databases on AWS/GCP/Azure",
+        "Learn database replication and sharding",
+        "Explore containerization with Docker for DBs"
+      ]
+    }
+  ],
+  "related_roles": [
+    "Data Engineer",
+    "SQL Developer",
+    "Systems Administrator",
+    "Cloud Database Engineer",
+    "Data Architect"
+  ],
+  "tips_and_motivation": [
+    "Practice SQL daily — it's the foundation of everything you’ll do",
+    "Keep backups — and test your recovery procedures often",
+    "Understand how indexing works to optimize performance",
+    "Don’t neglect documentation — especially for critical systems",
+    "Be proactive with security and user permissions",
+    "Learn how databases behave under stress by simulating traffic",
+    "Stay curious — databases evolve constantly with cloud and scale"
+  ]
+}

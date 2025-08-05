@@ -1,0 +1,145 @@
+{
+  "role": "Customer Service Executive",
+  "top_skills": [
+    "Effective Communication",
+    "Active Listening",
+    "Conflict Resolution",
+    "CRM Software Proficiency",
+    "Empathy and Patience",
+    "Time Management"
+  ],
+  "learning_resources": [
+    {
+      "title": "Customer Service Fundamentals",
+      "url": "https://www.coursera.org/learn/customer-service-fundamentals"
+    },
+    {
+      "title": "Handling Difficult Customers",
+      "url": "https://www.linkedin.com/learning/handling-difficult-customers"
+    },
+    {
+      "title": "Customer Service Mastery",
+      "url": "https://www.udemy.com/course/customer-service-mastery/"
+    },
+    {
+      "title": "Using Zendesk for Customer Service",
+      "url": "https://support.zendesk.com/hc/en-us/categories/4406084106394"
+    },
+    {
+      "title": "Interpersonal Skills for Customer Service",
+      "url": "https://www.futurelearn.com/courses/interpersonal-skills"
+    }
+  ],
+  "projects": [
+    "Create a customer support script for a product launch",
+    "Simulate a multi-channel support workflow (email, chat, phone)",
+    "Build a ticketing system using free CRM tools",
+    "Develop a feedback collection and analysis report",
+    "Train a chatbot for common customer queries"
+  ],
+  "certifications": [
+    "Certified Customer Service Professional (CCSP)",
+    "HubSpot Service Software Certification",
+    "Zendesk Support Administrator Certification",
+    "CX Certification by CX Academy",
+    "Customer Service Excellence Certification (ICMI)"
+  ],
+  "tools_and_soft_skills": {
+    "technical": [
+      "CRM Tools (Salesforce, Zendesk, Freshdesk)",
+      "Helpdesk Ticketing Systems",
+      "Live Chat Tools (Intercom, Drift)",
+      "Email Management Software",
+      "Call Center Systems",
+      "Microsoft Office / Google Workspace"
+    ],
+    "soft": [
+      "Empathy",
+      "Patience",
+      "Adaptability",
+      "Clear Communication",
+      "Conflict Resolution",
+      "Emotional Intelligence"
+    ]
+  },
+  "mentorship_and_community": [
+    "Join CX & Customer Service groups on LinkedIn",
+    "Follow customer service leaders and trainers online",
+    "Participate in support forums and Slack groups",
+    "Attend webinars hosted by CRM providers",
+    "Engage in mock support scenarios with peers",
+    "Volunteer for customer-facing roles in NGOs or startups"
+  ],
+  "weekly_plan": [
+    {
+      "week": 1,
+      "focus": "Communication and Soft Skills",
+      "tasks": [
+        "Practice clear and empathetic communication",
+        "Roleplay typical customer interactions",
+        "Watch training videos on emotional intelligence"
+      ]
+    },
+    {
+      "week": 2,
+      "focus": "CRM Tools and Ticketing",
+      "tasks": [
+        "Learn basics of a CRM tool like Zendesk or Freshdesk",
+        "Set up a mock support system",
+        "Categorize and prioritize sample tickets"
+      ]
+    },
+    {
+      "week": 3,
+      "focus": "Handling Complaints and Escalations",
+      "tasks": [
+        "Study escalation workflows",
+        "Practice defusing difficult conversations",
+        "Learn apology and recovery strategies"
+      ]
+    },
+    {
+      "week": 4,
+      "focus": "Multichannel Support",
+      "tasks": [
+        "Handle queries via email, chat, and phone (simulated)",
+        "Understand etiquette for each channel",
+        "Document standard response templates"
+      ]
+    },
+    {
+      "week": 5,
+      "focus": "Customer Feedback and Analytics",
+      "tasks": [
+        "Design customer feedback forms",
+        "Analyze sample customer feedback data",
+        "Suggest process improvements"
+      ]
+    },
+    {
+      "week": 6,
+      "focus": "Building Customer Loyalty",
+      "tasks": [
+        "Understand customer retention strategies",
+        "Learn to personalize customer experiences",
+        "Implement thank-you and follow-up workflows"
+      ]
+    }
+  ],
+  "related_roles": [
+    "Technical Support Specialist",
+    "Call Center Agent",
+    "Client Success Manager",
+    "Helpdesk Coordinator",
+    "Front Desk Representative"
+  ],
+  "tips_and_motivation": [
+    "Always listen more than you speak — truly understanding solves most issues",
+    "Stay calm and professional, even when customers aren’t",
+    "Empathy builds trust — customers remember how you made them feel",
+    "Learn from every interaction — even difficult ones",
+    "Use positive language to shift conversations",
+    "Keep learning new tools and techniques — support is evolving fast",
+    "Celebrate wins — even resolving one issue well is a big achievement"
+  ]
+}

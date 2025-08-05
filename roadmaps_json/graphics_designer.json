@@ -1,0 +1,146 @@
+{
+  "role": "Graphics Designer",
+  "top_skills": [
+    "Visual Design",
+    "Typography",
+    "Color Theory",
+    "Adobe Creative Suite (Photoshop, Illustrator, InDesign)",
+    "UI/UX Design Principles",
+    "Branding and Identity Design"
+  ],
+  "learning_resources": [
+    {
+      "title": "Graphic Design Specialization by CalArts",
+      "url": "https://www.coursera.org/specializations/graphic-design"
+    },
+    {
+      "title": "Adobe Photoshop for Beginners",
+      "url": "https://www.udemy.com/course/adobe-photoshop-cc-essentials-training-course/"
+    },
+    {
+      "title": "UI/UX Design with Figma",
+      "url": "https://www.coursera.org/projects/ui-ux-design-figma"
+    },
+    {
+      "title": "Canva Design School",
+      "url": "https://www.canva.com/learn/design-school/"
+    },
+    {
+      "title": "Color Theory Basics",
+      "url": "https://www.skillshare.com/classes/Color-Theory-Basics-For-Digital-Design/"
+    }
+  ],
+  "projects": [
+    "Design a logo and branding kit for a fictional startup",
+    "Redesign a landing page using UI/UX principles",
+    "Create a multi-page brochure using Adobe InDesign",
+    "Develop a social media campaign with visual assets",
+    "Build a personal portfolio website showcasing your designs"
+  ],
+  "certifications": [
+    "Adobe Certified Professional in Graphic Design & Illustration",
+    "Google UX Design Certificate",
+    "CalArts Graphic Design Specialization Certificate",
+    "Coursera UI/UX Design Certificate",
+    "LinkedIn Learning Graphic Design Paths"
+  ],
+  "tools_and_soft_skills": {
+    "technical": [
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "Figma",
+      "Adobe InDesign",
+      "Canva",
+      "CorelDRAW",
+      "Sketch"
+    ],
+    "soft": [
+      "Creativity",
+      "Communication",
+      "Time Management",
+      "Attention to Detail",
+      "Client Collaboration",
+      "Critical Thinking"
+    ]
+  },
+  "mentorship_and_community": [
+    "Join Behance and Dribbble for design inspiration and feedback",
+    "Follow designers on Instagram and LinkedIn",
+    "Attend Adobe MAX or local design meetups",
+    "Participate in daily/weekly design challenges (e.g., Daily UI)",
+    "Join design Discord communities or Slack groups",
+    "Seek feedback through peer design critiques"
+  ],
+  "weekly_plan": [
+    {
+      "week": 1,
+      "focus": "Design Fundamentals & Tools",
+      "tasks": [
+        "Understand elements of design (line, shape, texture, space)",
+        "Learn Adobe Photoshop basics",
+        "Practice creating simple visual compositions"
+      ]
+    },
+    {
+      "week": 2,
+      "focus": "Typography & Color Theory",
+      "tasks": [
+        "Explore font pairing and readability",
+        "Learn about color psychology and contrast",
+        "Create a poster using type and color rules"
+      ]
+    },
+    {
+      "week": 3,
+      "focus": "Layout Design & Branding",
+      "tasks": [
+        "Design business cards and letterheads",
+        "Study brand identity and logo construction",
+        "Create a fictional brand logo and style guide"
+      ]
+    },
+    {
+      "week": 4,
+      "focus": "UI/UX and Web Design Basics",
+      "tasks": [
+        "Explore UI/UX principles and wireframes",
+        "Use Figma to prototype an app or website",
+        "Redesign a basic website with better UX"
+      ]
+    },
+    {
+      "week": 5,
+      "focus": "Portfolio & Real-World Projects",
+      "tasks": [
+        "Build a portfolio website (Wix/Behance/WordPress)",
+        "Take on a freelance project or volunteer design task",
+        "Gather and apply feedback to improve designs"
+      ]
+    },
+    {
+      "week": 6,
+      "focus": "Refinement & Career Development",
+      "tasks": [
+        "Polish your top 5 projects for your portfolio",
+        "Create a strong resume and mock client pitch",
+        "Apply for internships or freelance opportunities"
+      ]
+    }
+  ],
+  "related_roles": [
+    "UI/UX Designer",
+    "Visual Designer",
+    "Creative Director",
+    "Product Designer",
+    "Illustrator"
+  ],
+  "tips_and_motivation": [
+    "Consistency is key — practice designing something every day",
+    "Seek constructive feedback — it’s the fastest way to grow",
+    "Keep a swipe file or mood board of your favorite designs",
+    "Study the work of experienced designers and reverse-engineer their methods",
+    "Don’t rely solely on tools — focus on core design thinking",
+    "Balance creativity with user needs and business goals",
+    "Your first portfolio doesn’t need to be perfect — just start and keep improving"
+  ]
+}

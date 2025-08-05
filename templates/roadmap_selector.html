@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Explore Careers - IT Career Recommender</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <h1 class="nav-logo"><a href="/">Career Recommender</a></h1>
+      <ul class="nav-menu">
+        <li><a href="/">Home</a></li>
+        <li><a href="/skills">Skills Assessment</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="main-content">
+    <div class="selector-container">
+      <div class="selector-header">
+        <h1>🌐 Explore IT Career Paths</h1>
+        <p>Discover detailed roadmaps for 17 IT careers. Filter by domain to find what fits you best.</p>
+      </div>
+
+      <div class="filter-section">
+        <h3>Filter by Domain:</h3>
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-domain="all">All Careers</button>
+          <button class="filter-btn" data-domain="AI/ML">AI/ML</button>
+          <button class="filter-btn" data-domain="Business">Business</button>
+          <button class="filter-btn" data-domain="Data Science">Data Science</button>
+          <button class="filter-btn" data-domain="Design">Design</button>
+          <button class="filter-btn" data-domain="Development">Development</button>
+          <button class="filter-btn" data-domain="Documentation">Documentation</button>
+          <button class="filter-btn" data-domain="Hardware">Hardware</button>
+          <button class="filter-btn" data-domain="Management">Management</button>
+          <button class="filter-btn" data-domain="Networking">Networking</button>
+          <button class="filter-btn" data-domain="Security">Security</button>
+          <button class="filter-btn" data-domain="Support">Support</button>
+        </div>
+      </div>
+
+      <div class="careers-grid" id="careersGrid">
+        {% for roadmap in roadmaps %}
+        <div class="career-card" data-domain="{{ roadmap.domain }}">
+          <div class="career-icon">
+            {% set domain = roadmap.domain|lower %}
+            {% if 'ai/ml' in domain %}
+              🤖
+            {% elif 'data' in domain %}
+              📊
+            {% elif 'development' in domain %}
+              💻
+            {% elif 'security' in domain %}
+              🔒
+            {% elif 'networking' in domain %}
+              🌐
+            {% elif 'support' in domain %}
+              🛠️
+            {% elif 'business' in domain %}
+              📈
+            {% elif 'design' in domain %}
+              🎨
+            {% elif 'hardware' in domain %}
+              🧰
+            {% elif 'management' in domain %}
+              📋
+            {% elif 'documentation' in domain %}
+              📄
+            {% else %}
+              🚀
+            {% endif %}
+          </div>
+          <div class="career-content">
+            <h3>{{ roadmap.name }}</h3>
+            <p class="career-domain">{{ roadmap.domain }}</p>
+            <p class="career-description">
+              Explore the roadmap to become a {{ roadmap.name }}.
+            </p>
+          </div>
+          <div class="career-actions">
+            <a href="/roadmap/{{ roadmap.slug }}" class="btn btn-primary">
+              View Roadmap →
+            </a>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+
+      <div class="cta-section">
+        <h2>Not Sure Which Career is Right for You?</h2>
+        <p>Take our skills assessment to get personalized career recommendations.</p>
+        <a href="/skills" class="btn btn-primary btn-large">
+          🧠 Take Skills Assessment
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2024 IT Career Recommender. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const careerCards = document.querySelectorAll('.career-card');
+
+    filterButtons.forEach(button => {
+      button.addEventListener('click', function () {
+        filterButtons.forEach(btn => btn.classList.remove('active'));
+        this.classList.add('active');
+
+        const selectedDomain = this.dataset.domain;
+
+        careerCards.forEach(card => {
+          if (selectedDomain === 'all' || card.dataset.domain === selectedDomain) {
+            card.style.display = 'block';
+            card.style.animation = 'fadeIn 0.3s ease-in';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    careerCards.forEach(card => {
+      card.addEventListener('mouseenter', function () {
+        this.style.transform = 'translateY(-5px)';
+      });
+
+      card.addEventListener('mouseleave', function () {
+        this.style.transform = 'translateY(0)';
+      });
+    });
+  </script>
+</body>
+</html>

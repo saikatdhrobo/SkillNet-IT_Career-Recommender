@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder - IT Career Recommender</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo"><a href="/">Career Recommender</a></h1>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="form-container">
+            <h1>📄 Professional Resume Builder</h1>
+            <p>Create a professional resume tailored to your career goals. Fill in your information below and we'll generate a polished PDF resume for you.</p>
+            
+            <form method="POST" action="/generate_resume" class="resume-form">
+                <div class="form-section">
+                    <h3>Personal Information</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Address</label>
+                            <input type="text" id="address" name="address">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-section">
+                    <h3>Professional Summary</h3>
+                    <div class="form-group">
+                        <label for="summary">Professional Summary</label>
+                        <textarea id="summary" name="summary" rows="4" placeholder="Write a brief summary of your professional background and career objectives..."></textarea>
+                    </div>
+                </div>
+                
+                <div class="form-section">
+                    <h3>Work Experience</h3>
+                    <div class="form-group">
+                        <label for="experience">Work Experience</label>
+                        <textarea id="experience" name="experience" rows="6" placeholder="List your work experience, including job titles, companies, dates, and key responsibilities..."></textarea>
+                    </div>
+                </div>
+                
+                <div class="form-section">
+                    <h3>Education</h3>
+                    <div class="form-group">
+                        <label for="education">Education</label>
+                        <textarea id="education" name="education" rows="4" placeholder="List your educational background, including degrees, institutions, and graduation dates..."></textarea>
+                    </div>
+                </div>
+                
+                <div class="form-section">
+                    <h3>Skills</h3>
+                    <div class="form-group">
+                        <label for="skills">Technical & Soft Skills</label>
+                        <textarea id="skills" name="skills" rows="4" placeholder="List your technical skills, programming languages, tools, and soft skills..."></textarea>
+                    </div>
+                </div>
+                
+                <div class="form-section">
+                    <h3>Projects</h3>
+                    <div class="form-group">
+                        <label for="projects">Projects & Achievements</label>
+                        <textarea id="projects" name="projects" rows="4" placeholder="Describe your notable projects, achievements, and contributions..."></textarea>
+                    </div>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" onclick="fillSampleData()">
+                        📝 Fill Sample Data
+                    </button>
+                    <button type="submit" class="btn btn-primary">
+                        📄 Generate Resume PDF
+                    </button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script>
+        function fillSampleData() {
+            document.getElementById('name').value = 'John Doe';
+            document.getElementById('email').value = 'john.doe@email.com';
+            document.getElementById('phone').value = '+1 (555) 123-4567';
+            document.getElementById('address').value = 'New York, NY';
+            document.getElementById('summary').value = 'Experienced software developer with 5+ years of experience in full-stack development. Passionate about creating efficient, scalable solutions and staying current with emerging technologies.';
+            document.getElementById('experience').value = 'Senior Software Developer | Tech Corp | 2021-Present\n• Led development of web applications using React and Node.js\n• Improved application performance by 40%\n• Mentored junior developers\n\nSoftware Developer | StartupXYZ | 2019-2021\n• Developed RESTful APIs and microservices\n• Collaborated with cross-functional teams\n• Implemented automated testing procedures';
+            document.getElementById('education').value = 'Bachelor of Science in Computer Science\nUniversity of Technology | 2015-2019\nGPA: 3.8/4.0';
+            document.getElementById('skills').value = 'Programming Languages: JavaScript, Python, Java, C++\nFrameworks: React, Node.js, Express, Django\nDatabases: MySQL, PostgreSQL, MongoDB\nTools: Git, Docker, AWS, Jenkins\nSoft Skills: Team Leadership, Problem Solving, Communication';
+            document.getElementById('projects').value = 'E-commerce Platform | 2023\n• Built full-stack e-commerce solution with React and Node.js\n• Integrated payment processing and inventory management\n• Deployed on AWS with CI/CD pipeline\n\nTask Management App | 2022\n• Developed mobile-responsive task management application\n• Implemented real-time collaboration features\n• Used React, Express, and Socket.io';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+{
+  "role": "Cyber Security Specialist",
+  "top_skills": [
+    "Network Security",
+    "Penetration Testing",
+    "Incident Response",
+    "Vulnerability Assessment",
+    "Security Information and Event Management (SIEM)",
+    "Cryptography"
+  ],
+  "learning_resources": [
+    {
+      "title": "Introduction to Cyber Security Specialization",
+      "url": "https://www.coursera.org/specializations/intro-cyber-security"
+    },
+    {
+      "title": "The Complete Cyber Security Course: Hackers Exposed!",
+      "url": "https://www.udemy.com/course/the-complete-cyber-security-course-hackers-exposed/"
+    },
+    {
+      "title": "Cybersecurity Essentials",
+      "url": "https://www.netacad.com/courses/cybersecurity/cybersecurity-essentials"
+    },
+    {
+      "title": "CompTIA Security+ Study Guide",
+      "url": "https://www.amazon.com/CompTIA-Security-Study-Guide-SY0-601/dp/1119736250"
+    },
+    {
+      "title": "OWASP Top 10 Web Application Security Risks",
+      "url": "https://owasp.org/www-project-top-ten/"
+    }
+  ],
+  "projects": [
+    "Set up a secure home lab with firewalls and intrusion detection",
+    "Perform vulnerability scans using open-source tools like OpenVAS",
+    "Simulate phishing attacks to test awareness training",
+    "Conduct penetration testing on a local web app using Kali Linux",
+    "Develop a basic incident response plan for a small organization"
+  ],
+  "certifications": [
+    "CompTIA Security+",
+    "Certified Ethical Hacker (CEH)",
+    "Certified Information Systems Security Professional (CISSP)",
+    "GIAC Security Essentials (GSEC)",
+    "Cisco Certified CyberOps Associate"
+  ],
+  "tools_and_soft_skills": {
+    "technical": [
+      "Wireshark",
+      "Nmap",
+      "Metasploit",
+      "Burp Suite",
+      "Snort",
+      "Kali Linux",
+      "SIEM tools (Splunk, IBM QRadar)",
+      "Firewall & IDS/IPS systems"
+    ],
+    "soft": [
+      "Critical Thinking",
+      "Problem Solving",
+      "Attention to Detail",
+      "Ethical Judgment",
+      "Incident Handling",
+      "Communication"
+    ]
+  },
+  "mentorship_and_community": [
+    "Join InfoSec communities on Reddit and Discord",
+    "Follow security researchers on Twitter and LinkedIn",
+    "Attend DEF CON or local BSides events",
+    "Contribute to open-source security tools",
+    "Participate in Capture The Flag (CTF) competitions",
+    "Engage in bug bounty platforms like HackerOne or Bugcrowd"
+  ],
+  "weekly_plan": [
+    {
+      "week": 1,
+      "focus": "Foundations of Cybersecurity",
+      "tasks": [
+        "Learn about CIA triad and basic security concepts",
+        "Explore different types of cyber attacks",
+        "Understand types of hackers and ethical responsibilities"
+      ]
+    },
+    {
+      "week": 2,
+      "focus": "Networking & System Basics",
+      "tasks": [
+        "Study TCP/IP, OSI Model, and common protocols",
+        "Use Wireshark to inspect network packets",
+        "Install and configure a basic firewall"
+      ]
+    },
+    {
+      "week": 3,
+      "focus": "Threats and Vulnerabilities",
+      "tasks": [
+        "Scan systems for vulnerabilities using Nmap/OpenVAS",
+        "Understand OWASP Top 10 and web vulnerabilities",
+        "Study recent data breaches and how they happened"
+      ]
+    },
+    {
+      "week": 4,
+      "focus": "Penetration Testing Basics",
+      "tasks": [
+        "Set up a virtual lab with Kali Linux",
+        "Run basic penetration tests on Metasploitable",
+        "Use Burp Suite to test a web application"
+      ]
+    },
+    {
+      "week": 5,
+      "focus": "Incident Response & SIEM",
+      "tasks": [
+        "Study incident response phases",
+        "Set up Splunk or Elastic SIEM in a lab",
+        "Analyze sample logs for suspicious behavior"
+      ]
+    },
+    {
+      "week": 6,
+      "focus": "Advanced Topics and Cloud Security",
+      "tasks": [
+        "Explore cloud security principles (AWS/GCP/Azure)",
+        "Understand IAM (Identity and Access Management)",
+        "Explore threat hunting and real-world attack simulations"
+      ]
+    }
+  ],
+  "related_roles": [
+    "Security Analyst",
+    "Penetration Tester",
+    "SOC Analyst",
+    "Network Security Engineer",
+    "Incident Responder",
+    "Information Security Consultant"
+  ],
+  "tips_and_motivation": [
+    "Never stop learning — cyber threats evolve daily",
+    "Practice in safe environments — labs and CTFs are your friends",
+    "Always think like an attacker to defend like a pro",
+    "Build your portfolio with real-world simulations",
+    "Stay updated on vulnerabilities and patches",
+    "Security is a mindset — not just a checklist",
+    "Focus on fundamentals before fancy tools"
+  ]
+}

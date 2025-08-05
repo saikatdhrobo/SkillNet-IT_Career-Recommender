@@ -1,0 +1,145 @@
+{
+  "role": "Helpdesk Engineer",
+  "top_skills": [
+    "Technical Troubleshooting",
+    "Customer Support and Communication",
+    "Operating System Support (Windows/Linux/macOS)",
+    "Ticketing Systems (e.g., Zendesk, Freshdesk)",
+    "Remote Desktop Support",
+    "Basic Networking Knowledge"
+  ],
+  "learning_resources": [
+    {
+      "title": "Technical Support Fundamentals",
+      "url": "https://www.coursera.org/learn/technical-support-fundamentals"
+    },
+    {
+      "title": "IT Support Professional Certificate by Google",
+      "url": "https://www.coursera.org/professional-certificates/google-it-support"
+    },
+    {
+      "title": "CompTIA A+ Certification Course",
+      "url": "https://www.udemy.com/course/comptia-a-certification-901-the-total-course/"
+    },
+    {
+      "title": "Customer Service Mastery",
+      "url": "https://www.udemy.com/course/customer-service-mastery/"
+    },
+    {
+      "title": "Windows 10 Troubleshooting for IT Support",
+      "url": "https://www.linkedin.com/learning/windows-10-troubleshooting-for-it-support"
+    }
+  ],
+  "projects": [
+    "Set up and document a home IT helpdesk environment",
+    "Build a virtual lab for OS installations and remote support practice",
+    "Simulate ticket handling using an open-source ticketing tool",
+    "Create troubleshooting guides for common software issues",
+    "Design a basic IT asset inventory tracking system"
+  ],
+  "certifications": [
+    "CompTIA A+",
+    "HDI Support Center Analyst (HDI-SCA)",
+    "Microsoft Certified: Modern Desktop Administrator Associate",
+    "ITIL Foundation Certification",
+    "Google IT Support Professional Certificate"
+  ],
+  "tools_and_soft_skills": {
+    "technical": [
+      "Ticketing Systems (Freshdesk, Zendesk, JIRA)",
+      "Remote Support Tools (TeamViewer, AnyDesk)",
+      "Operating Systems (Windows, Linux, macOS)",
+      "Basic Command Line (PowerShell, CMD, Bash)",
+      "Active Directory",
+      "Basic Networking Tools (ping, ipconfig, tracert)"
+    ],
+    "soft": [
+      "Empathy",
+      "Communication",
+      "Time Management",
+      "Patience",
+      "Adaptability",
+      "Stress Management"
+    ]
+  },
+  "mentorship_and_community": [
+    "Join r/techsupport or Spiceworks Community",
+    "Follow IT support professionals on LinkedIn",
+    "Attend webinars on IT support best practices",
+    "Engage in Discord or Reddit channels for IT helpdesk",
+    "Contribute to knowledge base documentation projects",
+    "Practice mentorship by helping peers with troubleshooting"
+  ],
+  "weekly_plan": [
+    {
+      "week": 1,
+      "focus": "IT Support Basics",
+      "tasks": [
+        "Understand the role and responsibilities of a helpdesk engineer",
+        "Learn about common hardware and software problems",
+        "Set up a basic helpdesk lab using a spare computer or VM"
+      ]
+    },
+    {
+      "week": 2,
+      "focus": "Operating Systems and Troubleshooting",
+      "tasks": [
+        "Install Windows/Linux on a VM",
+        "Practice solving boot issues, driver problems",
+        "Use built-in troubleshooting tools"
+      ]
+    },
+    {
+      "week": 3,
+      "focus": "Networking Essentials",
+      "tasks": [
+        "Learn IP addressing, DNS, and basic commands",
+        "Troubleshoot common network connectivity issues",
+        "Use tools like ping, tracert, and ipconfig"
+      ]
+    },
+    {
+      "week": 4,
+      "focus": "Remote Support & Ticketing",
+      "tasks": [
+        "Install and test TeamViewer or AnyDesk",
+        "Practice raising and resolving tickets in a sample system",
+        "Understand SLAs and customer service etiquette"
+      ]
+    },
+    {
+      "week": 5,
+      "focus": "Active Directory & Asset Management",
+      "tasks": [
+        "Explore basic AD functions (user creation, password reset)",
+        "Simulate managing IT assets in a spreadsheet or open-source tool",
+        "Document common helpdesk procedures"
+      ]
+    },
+    {
+      "week": 6,
+      "focus": "Professional Growth and Certification Prep",
+      "tasks": [
+        "Review certification materials (CompTIA A+, ITIL)",
+        "Join a peer study group",
+        "Prepare a mock interview or support scenario session"
+      ]
+    }
+  ],
+  "related_roles": [
+    "Desktop Support Technician",
+    "IT Support Specialist",
+    "System Administrator",
+    "Network Technician",
+    "Field Service Technician"
+  ],
+  "tips_and_motivation": [
+    "Treat every support call as an opportunity to learn",
+    "Document everything — it's gold for you and others",
+    "Stay calm under pressure; users appreciate empathy",
+    "Practice real-life scenarios in a home lab",
+    "Focus on communication just as much as tech skills",
+    "Certifications can help open doors — start with CompTIA A+",
+    "Support roles often lead to system admin or cybersecurity — keep growing"
+  ]
+}

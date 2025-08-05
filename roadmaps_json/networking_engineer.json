@@ -1,0 +1,146 @@
+{
+  "role": "Networking Engineer",
+  "top_skills": [
+    "Network Configuration and Troubleshooting",
+    "TCP/IP and OSI Model",
+    "Routing and Switching",
+    "Network Security",
+    "Firewall and VPN Configuration",
+    "Wireless Networking"
+  ],
+  "learning_resources": [
+    {
+      "title": "Computer Networking by Georgia Tech (Coursera)",
+      "url": "https://www.coursera.org/learn/computer-networking"
+    },
+    {
+      "title": "Cisco CCNA Networking Basics",
+      "url": "https://www.netacad.com/courses/packet-tracer"
+    },
+    {
+      "title": "Introduction to Networking (edX)",
+      "url": "https://www.edx.org/course/introduction-to-computer-networking"
+    },
+    {
+      "title": "Network Security Fundamentals (Udemy)",
+      "url": "https://www.udemy.com/course/network-security-fundamentals/"
+    },
+    {
+      "title": "Networking Concepts (LinkedIn Learning)",
+      "url": "https://www.linkedin.com/learning/networking-foundations-networking-basics"
+    }
+  ],
+  "projects": [
+    "Design and implement a small office network with VLANs",
+    "Set up a secure home lab using pfSense firewall",
+    "Configure a network with static and dynamic routing",
+    "Deploy a VPN for remote users",
+    "Monitor traffic and detect intrusions using Wireshark and Snort"
+  ],
+  "certifications": [
+    "Cisco Certified Network Associate (CCNA)",
+    "CompTIA Network+",
+    "Cisco Certified Network Professional (CCNP)",
+    "Juniper Networks Certified Associate (JNCIA)",
+    "AWS Certified Advanced Networking – Specialty"
+  ],
+  "tools_and_soft_skills": {
+    "technical": [
+      "Cisco IOS and Juniper JUNOS",
+      "Wireshark",
+      "pfSense and OpenVPN",
+      "Subnetting and IP Addressing",
+      "BGP, OSPF, EIGRP",
+      "Network Monitoring Tools (Nagios, Zabbix, SolarWinds)",
+      "Linux Networking Tools (ip, netstat, tcpdump)"
+    ],
+    "soft": [
+      "Analytical Thinking",
+      "Problem Solving",
+      "Attention to Detail",
+      "Time Management",
+      "Clear Communication",
+      "Incident Response and Documentation"
+    ]
+  },
+  "mentorship_and_community": [
+    "Join Cisco Learning Network and Reddit's r/networking",
+    "Participate in local or online network study groups",
+    "Contribute to open-source network tools on GitHub",
+    "Follow network engineers and Cisco/Juniper experts on LinkedIn",
+    "Attend virtual networking meetups and conferences",
+    "Ask and answer questions on Stack Exchange’s Network Engineering section"
+  ],
+  "weekly_plan": [
+    {
+      "week": 1,
+      "focus": "Networking Fundamentals and OSI Model",
+      "tasks": [
+        "Understand OSI and TCP/IP models",
+        "Study basic networking terms and concepts",
+        "Use Packet Tracer to build basic network topologies"
+      ]
+    },
+    {
+      "week": 2,
+      "focus": "IP Addressing and Subnetting",
+      "tasks": [
+        "Learn IPv4/IPv6 addressing schemes",
+        "Practice subnetting manually",
+        "Configure IP addressing in virtual environments"
+      ]
+    },
+    {
+      "week": 3,
+      "focus": "Routing and Switching",
+      "tasks": [
+        "Study static and dynamic routing (OSPF, EIGRP)",
+        "Understand switching concepts and VLANs",
+        "Build router and switch configurations in Packet Tracer/GNS3"
+      ]
+    },
+    {
+      "week": 4,
+      "focus": "Network Security and Firewalls",
+      "tasks": [
+        "Understand firewall rules and ACLs",
+        "Set up pfSense firewall",
+        "Explore basic network hardening techniques"
+      ]
+    },
+    {
+      "week": 5,
+      "focus": "Monitoring and Troubleshooting",
+      "tasks": [
+        "Use tools like Wireshark and tcpdump for traffic analysis",
+        "Set up SNMP monitoring",
+        "Troubleshoot connectivity issues and packet loss"
+      ]
+    },
+    {
+      "week": 6,
+      "focus": "Cloud Networking and VPNs",
+      "tasks": [
+        "Deploy a VPN using OpenVPN or WireGuard",
+        "Understand cloud networking concepts (VPC, subnets, gateways)",
+        "Explore AWS/GCP networking labs"
+      ]
+    }
+  ],
+  "related_roles": [
+    "Network Security Specialist",
+    "Systems Administrator",
+    "Cloud Network Engineer",
+    "Infrastructure Engineer",
+    "VoIP Engineer"
+  ],
+  "tips_and_motivation": [
+    "Set up a home lab to simulate real-world networks",
+    "Practice subnetting daily until it's second nature",
+    "Don’t skip learning the OSI model — it’s foundational",
+    "Keep Wireshark open while testing to understand traffic flow",
+    "Document every network you build or troubleshoot",
+    "Follow industry blogs and YouTube channels for tips and config walkthroughs",
+    "Start with CCNA and grow from there — hands-on is key to learning networking"
+  ]
+}

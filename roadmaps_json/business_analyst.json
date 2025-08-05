@@ -1,0 +1,145 @@
+{
+  "role": "Business Analyst",
+  "top_skills": [
+    "Requirements Gathering",
+    "Process Modeling",
+    "Data Analysis",
+    "Stakeholder Management",
+    "Business Process Improvement",
+    "Agile & Scrum Methodologies"
+  ],
+  "learning_resources": [
+    {
+      "title": "Business Analytics Specialization",
+      "url": "https://www.coursera.org/specializations/business-analytics"
+    },
+    {
+      "title": "Business Analysis Fundamentals",
+      "url": "https://www.udemy.com/course/business-analysis-fundamentals/"
+    },
+    {
+      "title": "Introduction to Business Analysis",
+      "url": "https://www.linkedin.com/learning/introduction-to-business-analysis"
+    },
+    {
+      "title": "BA Body of Knowledge (BABOK Guide)",
+      "url": "https://www.iiba.org/business-analysis-body-of-knowledge/"
+    },
+    {
+      "title": "Agile Business Analysis",
+      "url": "https://www.udemy.com/course/agile-business-analysis/"
+    }
+  ],
+  "projects": [
+    "Analyze customer feedback to identify key business trends",
+    "Design a dashboard for KPI monitoring using Excel or Power BI",
+    "Create a process map and suggest automation improvements",
+    "Develop user stories and acceptance criteria for a new feature",
+    "Conduct a gap analysis between current and future processes"
+  ],
+  "certifications": [
+    "Certified Business Analysis Professional (CBAP)",
+    "PMI Professional in Business Analysis (PMI-PBA)",
+    "Entry Certificate in Business Analysis (ECBA)",
+    "Certified Agile Business Analyst (IIBA-AAC)",
+    "Scrum Product Owner Certified (SPOC)"
+  ],
+  "tools_and_soft_skills": {
+    "technical": [
+      "Microsoft Excel (Advanced Functions, Pivot Tables)",
+      "Power BI or Tableau",
+      "SQL for Data Analysis",
+      "JIRA and Confluence",
+      "Lucidchart / Draw.io for process modeling",
+      "Python (basic data analysis)"
+    ],
+    "soft": [
+      "Critical Thinking",
+      "Effective Communication",
+      "Problem Solving",
+      "Time Management",
+      "Collaboration",
+      "Negotiation and Facilitation"
+    ]
+  },
+  "mentorship_and_community": [
+    "Join the International Institute of Business Analysis (IIBA)",
+    "Follow BA experts on LinkedIn and Medium",
+    "Participate in local or virtual BA meetups",
+    "Contribute to business analysis discussions on Reddit or BA Times",
+    "Attend BA webinars and workshops",
+    "Seek a mentor through IIBA or professional networks"
+  ],
+  "weekly_plan": [
+    {
+      "week": 1,
+      "focus": "Introduction to Business Analysis",
+      "tasks": [
+        "Understand the BA role and lifecycle",
+        "Study basic terms and tools used by BAs",
+        "Explore real job descriptions to understand expectations"
+      ]
+    },
+    {
+      "week": 2,
+      "focus": "Requirements Gathering & Stakeholder Management",
+      "tasks": [
+        "Learn techniques like interviews, surveys, and workshops",
+        "Create a stakeholder map",
+        "Write sample user stories"
+      ]
+    },
+    {
+      "week": 3,
+      "focus": "Process Modeling & Documentation",
+      "tasks": [
+        "Create flowcharts and process maps",
+        "Practice writing use cases and functional specs",
+        "Learn UML basics"
+      ]
+    },
+    {
+      "week": 4,
+      "focus": "Data Analysis & Visualization",
+      "tasks": [
+        "Analyze a dataset using Excel or SQL",
+        "Create dashboards in Power BI or Tableau",
+        "Interpret metrics and KPIs"
+      ]
+    },
+    {
+      "week": 5,
+      "focus": "Agile Frameworks & Tools",
+      "tasks": [
+        "Understand Agile vs Waterfall",
+        "Explore Scrum roles and ceremonies",
+        "Use JIRA to manage a mock project"
+      ]
+    },
+    {
+      "week": 6,
+      "focus": "Case Studies & Interview Prep",
+      "tasks": [
+        "Solve 1–2 case studies",
+        "Prepare answers for behavioral and situational BA questions",
+        "Review common BA tools and terminology"
+      ]
+    }
+  ],
+  "related_roles": [
+    "Product Owner",
+    "Data Analyst",
+    "Project Manager",
+    "Scrum Master",
+    "Process Analyst"
+  ],
+  "tips_and_motivation": [
+    "Focus on understanding the *why* behind business decisions",
+    "Practice active listening with stakeholders",
+    "Document everything clearly — clarity is key in business analysis",
+    "Don’t be afraid to ask questions — it’s part of the job",
+    "Build relationships across departments — collaboration is critical",
+    "Stay updated with new BA tools and methodologies",
+    "Practice real-world problem-solving through mock projects"
+  ]
+}

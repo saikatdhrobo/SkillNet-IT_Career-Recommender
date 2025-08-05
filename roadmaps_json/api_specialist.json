@@ -1,0 +1,146 @@
+{
+  "role": "API Specialist",
+  "top_skills": [
+    "RESTful API Design",
+    "JSON and XML Data Formats",
+    "Authentication & Authorization (OAuth 2.0, JWT)",
+    "API Documentation (Swagger/OpenAPI)",
+    "API Security Best Practices",
+    "API Testing and Monitoring"
+  ],
+  "learning_resources": [
+    {
+      "title": "Designing RESTful APIs",
+      "url": "https://www.coursera.org/learn/restful-apis"
+    },
+    {
+      "title": "API Development with Swagger and OpenAPI",
+      "url": "https://www.udemy.com/course/api-development-swagger-openapi/"
+    },
+    {
+      "title": "Postman API Fundamentals",
+      "url": "https://learning.postman.com/student/path/5187"
+    },
+    {
+      "title": "OAuth 2.0 Simplified",
+      "url": "https://oauth.net/2/"
+    },
+    {
+      "title": "API Security Best Practices",
+      "url": "https://cloud.google.com/apis/design"
+    }
+  ],
+  "projects": [
+    "Build a RESTful API for a task management system",
+    "Integrate third-party APIs (e.g., Google Maps, Twitter API)",
+    "Create Swagger documentation for an existing API",
+    "Implement OAuth 2.0 authentication for a web service",
+    "Monitor API usage and log performance metrics"
+  ],
+  "certifications": [
+    "Postman API Expert Certification",
+    "Microsoft Certified: Azure Developer Associate",
+    "Google Cloud Digital Leader (API-focused)",
+    "AWS Certified Developer – Associate",
+    "Apigee API Engineer Certification"
+  ],
+  "tools_and_soft_skills": {
+    "technical": [
+      "Postman",
+      "Swagger/OpenAPI",
+      "API Gateway (Apigee, AWS API Gateway, Kong)",
+      "Node.js / Express.js / Flask",
+      "OAuth 2.0 / JWT",
+      "API Monitoring Tools (New Relic, Datadog)",
+      "Docker / Kubernetes (for API deployment)"
+    ],
+    "soft": [
+      "Clear Technical Communication",
+      "Problem Solving",
+      "Collaboration with Backend Teams",
+      "Attention to Detail",
+      "Time Management",
+      "Documentation Skills"
+    ]
+  },
+  "mentorship_and_community": [
+    "Join API Dev groups on Reddit and Stack Overflow",
+    "Follow OpenAPI Initiative and Postman blogs",
+    "Contribute to open-source API projects on GitHub",
+    "Attend API Days or similar developer conferences",
+    "Engage in discussions on Dev.to or Hashnode",
+    "Review API design patterns and suggest improvements"
+  ],
+  "weekly_plan": [
+    {
+      "week": 1,
+      "focus": "REST APIs and Data Formats",
+      "tasks": [
+        "Learn REST principles and CRUD operations",
+        "Understand JSON, XML, and HTTP status codes",
+        "Practice with mock APIs using Postman"
+      ]
+    },
+    {
+      "week": 2,
+      "focus": "API Design and Documentation",
+      "tasks": [
+        "Design your first API for a simple app",
+        "Write OpenAPI spec with Swagger Editor",
+        "Set up API versioning and documentation"
+      ]
+    },
+    {
+      "week": 3,
+      "focus": "Authentication & Authorization",
+      "tasks": [
+        "Implement OAuth 2.0 and JWT in an app",
+        "Learn about scopes and token management",
+        "Secure endpoints based on user roles"
+      ]
+    },
+    {
+      "week": 4,
+      "focus": "Testing and Monitoring",
+      "tasks": [
+        "Automate API tests using Postman or Newman",
+        "Mock APIs for testing client-side apps",
+        "Set up basic logging and API usage metrics"
+      ]
+    },
+    {
+      "week": 5,
+      "focus": "API Integration & Scaling",
+      "tasks": [
+        "Integrate with 2–3 public APIs",
+        "Rate limiting and throttling strategies",
+        "Handle pagination and error responses"
+      ]
+    },
+    {
+      "week": 6,
+      "focus": "Deployment and Gateways",
+      "tasks": [
+        "Deploy API to cloud (Heroku/AWS/GCP)",
+        "Use API Gateway for traffic control",
+        "Containerize your API using Docker"
+      ]
+    }
+  ],
+  "related_roles": [
+    "Backend Developer",
+    "Integration Engineer",
+    "Cloud Engineer",
+    "DevOps Engineer",
+    "Solutions Architect"
+  ],
+  "tips_and_motivation": [
+    "APIs are the glue of modern systems — master them well",
+    "Think about your API consumers — design for usability",
+    "Documentation isn’t optional — it’s your API’s interface",
+    "Secure everything — never leave an endpoint unprotected",
+    "Use versioning to future-proof your APIs",
+    "Monitor, log, and iterate based on real usage",
+    "Stay updated with evolving API standards like GraphQL"
+  ]
+}

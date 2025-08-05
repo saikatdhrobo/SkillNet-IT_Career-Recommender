@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - IT Career Recommender</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo"><a href="/">Career Recommender</a></h1>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/skills">Skills Assessment</a></li>
+                <li><a href="/roadmap_selector">Explore Careers</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="page-container">
+            <h1>About IT Smart Career Recommender</h1>
+            
+            <div class="content-section">
+                <h2>Our Mission</h2>
+                <p>We believe that everyone deserves to find their perfect career path in the rapidly evolving world of Information Technology. Our AI-powered career recommender system helps individuals discover IT careers that align with their skills, interests, and goals.</p>
+            </div>
+            
+            <div class="content-section">
+                <h2>How It Works</h2>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h3>Skills Assessment</h3>
+                        <p>Complete our comprehensive 17-skill assessment covering all major IT domains.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h3>AI Analysis</h3>
+                        <p>Our machine learning model analyzes your skills and matches them with career opportunities.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h3>Personalized Recommendations</h3>
+                        <p>Receive top 3 career recommendations with detailed match percentages and analysis.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">4</div>
+                        <h3>Career Roadmaps</h3>
+                        <p>Access detailed learning paths, resources, and project ideas for your chosen career.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="content-section">
+                <h2>Features</h2>
+                <ul class="features-list">
+                    <li>🧠 Comprehensive skills assessment across 17 IT domains</li>
+                    <li>🤖 AI-powered career matching algorithm</li>
+                    <li>📊 Detailed skill analysis and improvement recommendations</li>
+                    <li>🗺️ Complete career roadmaps with learning resources</li>
+                    <li>📄 Professional resume builder</li>
+                    <li>📱 Responsive design for all devices</li>
+                    <li>💾 Export results as JSON for future reference</li>
+                </ul>
+            </div>
+            
+            <div class="content-section">
+                <h2>Technology Stack</h2>
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <h4>Backend</h4>
+                        <p>Flask (Python)</p>
+                    </div>
+                    <div class="tech-item">
+                        <h4>Frontend</h4>
+                        <p>HTML, CSS, JavaScript</p>
+                    </div>
+                    <div class="tech-item">
+                        <h4>Machine Learning</h4>
+                        <p>Scikit-learn, Pandas</p>
+                    </div>
+                    <div class="tech-item">
+                        <h4>PDF Generation</h4>
+                        <p>xhtml2pdf</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="/faq">FAQ</a>
+                <a href="/terms">Terms</a>
+                <a href="/disclaimer">Disclaimer</a>
+                <a href="/contact">Contact</a>
+            </div>
+            <p>&copy; 2024 IT Career Recommender. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

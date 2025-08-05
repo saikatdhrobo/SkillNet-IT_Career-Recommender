@@ -1,0 +1,145 @@
+{
+  "role": "Project Manager",
+  "top_skills": [
+    "Project Planning and Scheduling",
+    "Risk Management",
+    "Budgeting and Cost Control",
+    "Agile and Scrum Methodologies",
+    "Stakeholder Communication",
+    "Team Leadership"
+  ],
+  "learning_resources": [
+    {
+      "title": "Introduction to Project Management",
+      "url": "https://www.edx.org/course/introduction-to-project-management"
+    },
+    {
+      "title": "Project Management Principles and Practices",
+      "url": "https://www.coursera.org/specializations/project-management"
+    },
+    {
+      "title": "Agile Project Management",
+      "url": "https://www.udemy.com/course/agile-project-management/"
+    },
+    {
+      "title": "Scrum Training Series",
+      "url": "https://www.scrumtrainingseries.com/"
+    },
+    {
+      "title": "PMBOK Guide by PMI",
+      "url": "https://www.pmi.org/pmbok-guide-standards"
+    }
+  ],
+  "projects": [
+    "Plan and manage a product launch using Agile methodology",
+    "Create a detailed project charter and stakeholder register",
+    "Develop a risk management plan for a software project",
+    "Execute a project using Scrum sprints and retrospectives",
+    "Use MS Project or Jira to track milestones and tasks"
+  ],
+  "certifications": [
+    "Project Management Professional (PMP)",
+    "Certified ScrumMaster (CSM)",
+    "PRINCE2 Foundation/Practitioner",
+    "Agile Certified Practitioner (PMI-ACP)",
+    "Certified Associate in Project Management (CAPM)"
+  ],
+  "tools_and_soft_skills": {
+    "technical": [
+      "Project Management Tools (Jira, Trello, Asana, MS Project)",
+      "Gantt Charts and Kanban Boards",
+      "Budgeting Software (Excel, Smartsheet)",
+      "Time Tracking Tools (Toggl, Harvest)",
+      "Risk Analysis Tools",
+      "Documentation Tools (Confluence, Notion)"
+    ],
+    "soft": [
+      "Leadership",
+      "Time Management",
+      "Communication and Negotiation",
+      "Problem-Solving",
+      "Decision Making",
+      "Conflict Resolution"
+    ]
+  },
+  "mentorship_and_community": [
+    "Join PMI Chapters and attend meetups",
+    "Participate in Agile/Scrum communities",
+    "Follow project management influencers on LinkedIn",
+    "Contribute to PM blogs and forums (e.g., Reddit, Stack Exchange)",
+    "Attend webinars and conferences like PMI Global Summit",
+    "Engage in case study discussions and PM simulations"
+  ],
+  "weekly_plan": [
+    {
+      "week": 1,
+      "focus": "Project Management Foundations",
+      "tasks": [
+        "Study PM life cycle and knowledge areas",
+        "Understand PMBOK processes and terminology",
+        "Explore real-world project case studies"
+      ]
+    },
+    {
+      "week": 2,
+      "focus": "Planning and Budgeting",
+      "tasks": [
+        "Create a WBS (Work Breakdown Structure)",
+        "Develop a project schedule using Gantt charts",
+        "Learn cost estimation and budgeting techniques"
+      ]
+    },
+    {
+      "week": 3,
+      "focus": "Agile and Scrum",
+      "tasks": [
+        "Learn Scrum framework (roles, ceremonies, artifacts)",
+        "Practice creating user stories and sprint plans",
+        "Simulate a sprint retrospective"
+      ]
+    },
+    {
+      "week": 4,
+      "focus": "Risk and Quality Management",
+      "tasks": [
+        "Identify project risks and create a risk register",
+        "Study quality planning, assurance, and control",
+        "Use checklists and metrics to monitor quality"
+      ]
+    },
+    {
+      "week": 5,
+      "focus": "Stakeholder and Communication Management",
+      "tasks": [
+        "Map stakeholders and define communication needs",
+        "Develop a communication plan",
+        "Practice conflict resolution scenarios"
+      ]
+    },
+    {
+      "week": 6,
+      "focus": "Project Execution and Closing",
+      "tasks": [
+        "Track project progress using project management tools",
+        "Conduct project closure meeting and documentation",
+        "Reflect on lessons learned and continuous improvement"
+      ]
+    }
+  ],
+  "related_roles": [
+    "Program Manager",
+    "Scrum Master",
+    "Product Manager",
+    "Business Analyst",
+    "Operations Manager"
+  ],
+  "tips_and_motivation": [
+    "Good planning is half the work done — invest time in it",
+    "Clear communication prevents most project failures",
+    "Always be prepared with a risk mitigation plan",
+    "Learn to manage both people and processes",
+    "Keep learning — tools and methodologies evolve constantly",
+    "Celebrate team wins — morale drives performance",
+    "Don’t fear change — adaptability is a PM’s superpower"
+  ]
+}

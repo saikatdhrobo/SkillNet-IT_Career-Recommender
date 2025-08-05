@@ -1,0 +1,145 @@
+{
+  "role": "Software Developer",
+  "top_skills": [
+    "Programming Fundamentals",
+    "Object-Oriented Programming (OOP)",
+    "Data Structures and Algorithms",
+    "Version Control (Git)",
+    "Debugging and Testing",
+    "Software Development Life Cycle (SDLC)"
+  ],
+  "learning_resources": [
+    {
+      "title": "CS50's Introduction to Computer Science",
+      "url": "https://cs50.harvard.edu/x/"
+    },
+    {
+      "title": "Object-Oriented Programming in Java",
+      "url": "https://www.coursera.org/learn/object-oriented-java"
+    },
+    {
+      "title": "Data Structures and Algorithms Specialization",
+      "url": "https://www.coursera.org/specializations/data-structures-algorithms"
+    },
+    {
+      "title": "Git & GitHub Crash Course",
+      "url": "https://www.udemy.com/course/git-and-github-crash-course/"
+    },
+    {
+      "title": "The Complete Software Developer's Career Guide",
+      "url": "https://www.amazon.com/dp/0999081411"
+    }
+  ],
+  "projects": [
+    "Build a personal portfolio website",
+    "Create a task management system with authentication",
+    "Develop a RESTful API using Node.js or Django",
+    "Contribute to an open-source project on GitHub",
+    "Build a CRUD application with a database"
+  ],
+  "certifications": [
+    "Meta Front-End Developer Professional Certificate",
+    "Google IT Automation with Python",
+    "Microsoft Certified: Azure Developer Associate",
+    "Oracle Certified Professional, Java SE Programmer",
+    "AWS Certified Developer – Associate"
+  ],
+  "tools_and_soft_skills": {
+    "technical": [
+      "Languages (Python, Java, C++, JavaScript)",
+      "Git & GitHub",
+      "IDE (VS Code, IntelliJ, Eclipse)",
+      "Databases (MySQL, MongoDB)",
+      "Testing Tools (JUnit, PyTest)",
+      "APIs and Web Services (REST, JSON)"
+    ],
+    "soft": [
+      "Team Collaboration",
+      "Problem Solving",
+      "Time Management",
+      "Critical Thinking",
+      "Adaptability",
+      "Attention to Detail"
+    ]
+  },
+  "mentorship_and_community": [
+    "Join developer communities on Reddit, Discord, and Stack Overflow",
+    "Attend local or virtual hackathons and coding meetups",
+    "Follow open-source maintainers and developers on GitHub",
+    "Participate in coding challenges (LeetCode, HackerRank)",
+    "Get a mentor via platforms like ADPList or CodingCoach"
+  ],
+  "weekly_plan": [
+    {
+      "week": 1,
+      "focus": "Programming Basics",
+      "tasks": [
+        "Master variables, loops, conditionals, and functions",
+        "Choose a primary language to focus on",
+        "Solve basic problems on HackerRank or LeetCode"
+      ]
+    },
+    {
+      "week": 2,
+      "focus": "OOP and Version Control",
+      "tasks": [
+        "Learn classes, objects, inheritance, and polymorphism",
+        "Set up Git and GitHub, learn basic commands",
+        "Push a simple project to GitHub"
+      ]
+    },
+    {
+      "week": 3,
+      "focus": "Data Structures & Algorithms",
+      "tasks": [
+        "Implement arrays, linked lists, stacks, and queues",
+        "Learn sorting/searching algorithms",
+        "Solve intermediate DSA problems"
+      ]
+    },
+    {
+      "week": 4,
+      "focus": "Web Development Basics",
+      "tasks": [
+        "Learn HTML, CSS, and JavaScript",
+        "Create a basic website",
+        "Host it using GitHub Pages or Netlify"
+      ]
+    },
+    {
+      "week": 5,
+      "focus": "Backend Development",
+      "tasks": [
+        "Choose a backend framework (Node.js, Flask, Django)",
+        "Build a simple REST API",
+        "Connect it with a database"
+      ]
+    },
+    {
+      "week": 6,
+      "focus": "Testing and Deployment",
+      "tasks": [
+        "Learn basics of unit testing",
+        "Write test cases for your project",
+        "Deploy your full-stack project on Heroku or Vercel"
+      ]
+    }
+  ],
+  "related_roles": [
+    "Frontend Developer",
+    "Backend Developer",
+    "Full Stack Developer",
+    "DevOps Engineer",
+    "Software Tester",
+    "Mobile App Developer"
+  ],
+  "tips_and_motivation": [
+    "Build projects — theory alone won’t make you a developer",
+    "Contribute to open-source to gain real-world experience",
+    "Read others’ code on GitHub to learn best practices",
+    "Never stop learning — tech stacks evolve constantly",
+    "Use version control even for small projects",
+    "Break big problems into small parts and tackle them one by one",
+    "Focus on clean, readable, and maintainable code"
+  ]
+}

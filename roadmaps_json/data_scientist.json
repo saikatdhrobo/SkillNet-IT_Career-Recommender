@@ -1,0 +1,147 @@
+{
+  "role": "Data Scientist",
+  "top_skills": [
+    "Python Programming",
+    "Data Cleaning and Preprocessing",
+    "Exploratory Data Analysis (EDA)",
+    "Machine Learning Algorithms",
+    "Statistical Analysis",
+    "Data Visualization"
+  ],
+  "learning_resources": [
+    {
+      "title": "Applied Data Science with Python Specialization",
+      "url": "https://www.coursera.org/specializations/data-science-python"
+    },
+    {
+      "title": "Machine Learning by Stanford University (Andrew Ng)",
+      "url": "https://www.coursera.org/learn/machine-learning"
+    },
+    {
+      "title": "Data Science and Machine Learning Bootcamp with R",
+      "url": "https://www.udemy.com/course/data-science-and-machine-learning-bootcamp-with-r/"
+    },
+    {
+      "title": "Introduction to Data Science in Python",
+      "url": "https://www.edx.org/course/introduction-to-data-science"
+    },
+    {
+      "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow (Book)",
+      "url": "https://www.oreilly.com/library/view/hands-on-machine-learning/9781492032632/"
+    }
+  ],
+  "projects": [
+    "Predict customer churn using machine learning models",
+    "Build a recommendation system using collaborative filtering",
+    "Create interactive dashboards using Plotly and Dash",
+    "Analyze social media sentiment using NLP",
+    "Forecast stock prices using time series analysis"
+  ],
+  "certifications": [
+    "IBM Data Science Professional Certificate",
+    "Google Professional Data Engineer",
+    "Microsoft Certified: Azure Data Scientist Associate",
+    "Data Science Council of America (DASCA) Senior Data Scientist (SDS)",
+    "HarvardX Data Science Professional Certificate"
+  ],
+  "tools_and_soft_skills": {
+    "technical": [
+      "Python (NumPy, Pandas, Scikit-Learn, TensorFlow)",
+      "R Programming",
+      "SQL",
+      "Jupyter Notebooks",
+      "Matplotlib/Seaborn",
+      "Tableau/Power BI",
+      "Cloud Platforms (AWS, GCP, Azure)",
+      "Git and GitHub"
+    ],
+    "soft": [
+      "Curiosity and Critical Thinking",
+      "Problem Solving",
+      "Communication and Storytelling with Data",
+      "Team Collaboration",
+      "Business Acumen",
+      "Time Management"
+    ]
+  },
+  "mentorship_and_community": [
+    "Join Kaggle and participate in competitions",
+    "Follow data scientists on LinkedIn, Medium, and Twitter",
+    "Contribute to open-source data science projects on GitHub",
+    "Attend data science meetups and virtual conferences",
+    "Engage in peer code reviews and data discussions",
+    "Subscribe to newsletters like Data Elixir or Towards Data Science"
+  ],
+  "weekly_plan": [
+    {
+      "week": 1,
+      "focus": "Python for Data Science",
+      "tasks": [
+        "Brush up on Python basics and libraries (NumPy, Pandas)",
+        "Work on data manipulation tasks",
+        "Do basic visualizations with Matplotlib"
+      ]
+    },
+    {
+      "week": 2,
+      "focus": "Exploratory Data Analysis and Visualization",
+      "tasks": [
+        "Practice EDA on real datasets",
+        "Use Seaborn and Plotly for advanced visualizations",
+        "Learn summary statistics and distributions"
+      ]
+    },
+    {
+      "week": 3,
+      "focus": "Machine Learning Fundamentals",
+      "tasks": [
+        "Understand supervised vs. unsupervised learning",
+        "Implement linear regression, decision trees, and k-NN",
+        "Evaluate model performance with metrics (accuracy, F1-score)"
+      ]
+    },
+    {
+      "week": 4,
+      "focus": "Advanced Models and Feature Engineering",
+      "tasks": [
+        "Explore ensemble methods like Random Forest and XGBoost",
+        "Learn feature scaling and encoding techniques",
+        "Try cross-validation and hyperparameter tuning"
+      ]
+    },
+    {
+      "week": 5,
+      "focus": "NLP and Time Series",
+      "tasks": [
+        "Learn basics of Natural Language Processing",
+        "Try sentiment analysis with NLTK or spaCy",
+        "Explore time series forecasting with ARIMA or Prophet"
+      ]
+    },
+    {
+      "week": 6,
+      "focus": "Deployment and Real-World Applications",
+      "tasks": [
+        "Learn model deployment with Flask/Streamlit",
+        "Use Git and GitHub for version control",
+        "Explore APIs, cloud deployment options, and dashboards"
+      ]
+    }
+  ],
+  "related_roles": [
+    "Machine Learning Engineer",
+    "Data Analyst",
+    "AI Engineer",
+    "Business Intelligence Analyst",
+    "Data Engineer"
+  ],
+  "tips_and_motivation": [
+    "Start with real-world datasets — they teach you the most",
+    "Explain your insights — storytelling is key in data science",
+    "Don’t skip EDA — it reveals the heart of the data",
+    "Keep a portfolio on GitHub to showcase your projects",
+    "Stay updated — data science evolves rapidly",
+    "Practice regularly on Kaggle and DataCamp",
+    "Always question the data before trusting the results"
+  ]
+}

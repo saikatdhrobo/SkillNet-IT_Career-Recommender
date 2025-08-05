@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Career Recommendations - IT Career Recommender</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <style>
+        .match-bar {
+            background-color: #e0e0e0;
+            border-radius: 4px;
+            overflow: hidden;
+            position: relative;
+            height: 24px;
+            margin-top: 8px;
+        }
+
+        .match-fill {
+            background-color: #4caf50;
+            height: 100%;
+            width: 0%;
+            color: white;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            padding-left: 10px;
+            white-space: nowrap;
+            transition: width 1s ease-in-out;
+        }
+
+        .match-text {
+            position: absolute;
+            right: 8px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 0.9em;
+            color: #333;
+        }
+
+        .top-match-badge {
+            background-color: gold;
+            color: black;
+            font-weight: bold;
+            padding: 4px 8px;
+            border-radius: 4px;
+            margin-top: 5px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo"><a href="/">Career Recommender</a></h1>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="results-container">
+            <h1>🎯 Your Career Recommendations</h1>
+            <p>Based on your skills assessment, here are the top career matches for you:</p>
+            
+            <div class="recommendations">
+                {% for prediction in predictions %}
+                <div class="recommendation-card rank-{{ prediction.rank }}">
+                    <div class="rank-badge">{{ prediction.rank }}</div>
+                    <div class="career-info">
+                        <h3>{{ prediction.career }}</h3>
+
+                        {% if prediction.rank == 1 %}
+                            <div class="top-match-badge">🏆 Top Match</div>
+                        {% endif %}
+
+                        <div class="match-bar" data-percentage="{{ prediction.match_percentage }}">
+                            <div class="match-fill"></div>
+                            <span class="match-text">{{ prediction.match_percentage }}% Match</span>
+                        </div>
+                    </div>
+                    <div class="career-actions">
+                        <a href="/roadmap/{{ prediction.career.lower().replace(' ', '_') }}" class="btn btn-sm btn-primary">
+                            🗺️ View Roadmap
+                        </a>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            
+            <div class="analysis-section">
+                <div class="analysis-grid">
+                    <div class="analysis-card strengths">
+                        <h3>💪 Your Strengths</h3>
+                        {% if analysis.strengths %}
+                        <ul>
+                            {% for strength in analysis.strengths %}
+                            <li>{{ strength }}</li>
+                            {% endfor %}
+                        </ul>
+                        {% else %}
+                        <p>Continue developing your skills to identify key strengths.</p>
+                        {% endif %}
+                    </div>
+                    
+                    <div class="analysis-card improvements">
+                        <h3>📈 Areas for Improvement</h3>
+                        {% if analysis.improvements %}
+                        <ul>
+                            {% for improvement in analysis.improvements %}
+                            <li>{{ improvement }}</li>
+                            {% endfor %}
+                        </ul>
+                        {% else %}
+                        <p>Great job! Your skill levels look well-balanced.</p>
+                        {% endif %}
+                    </div>
+                    
+                    <div class="analysis-card recommendations">
+                        <h3>💡 Recommendations</h3>
+                        {% if analysis.recommendations %}
+                        <ul>
+                            {% for recommendation in analysis.recommendations %}
+                            <li>{{ recommendation }}</li>
+                            {% endfor %}
+                        </ul>
+                        {% else %}
+                        <p>Keep up the great work and continue learning!</p>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+            
+            <div class="action-buttons">
+                <a href="/resume" class="btn btn-secondary">📄 Build Resume</a>
+                <a href="/roadmap_selector" class="btn btn-secondary">🌐 Explore All Careers</a>
+                <button onclick="exportResults()" class="btn btn-secondary">📊 Export as JSON</button>
+                <a href="/skills" class="btn btn-primary">🔄 Retake Assessment</a>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function exportResults() {
+            const results = {
+                timestamp: new Date().toISOString(),
+                recommendations: {{ predictions | tojson }},
+                analysis: {{ analysis | tojson }},
+                skills: {{ skill_data | tojson }}
+            };
+
+            const dataStr = JSON.stringify(results, null, 2);
+            const dataBlob = new Blob([dataStr], { type: 'application/json' });
+            const url = URL.createObjectURL(dataBlob);
+
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'career_recommendations.json';
+            link.click();
+
+            URL.revokeObjectURL(url);
+        }
+
+        // Animate match bars
+        window.addEventListener("load", () => {
+            const bars = document.querySelectorAll(".match-bar");
+            bars.forEach(bar => {
+                const percentage = bar.getAttribute("data-percentage");
+                const fill = bar.querySelector(".match-fill");
+                fill.style.width = percentage + "%";
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+{
+  "role": "Software Tester",
+  "top_skills": [
+    "Manual Testing",
+    "Automation Testing",
+    "Test Case Design",
+    "Bug Tracking and Reporting",
+    "Regression and Smoke Testing",
+    "API Testing"
+  ],
+  "learning_resources": [
+    {
+      "title": "Software Testing and Automation Specialization",
+      "url": "https://www.coursera.org/specializations/software-testing-automation"
+    },
+    {
+      "title": "Manual Software Testing Course",
+      "url": "https://www.udemy.com/course/manual-software-testing/"
+    },
+    {
+      "title": "Selenium WebDriver with Java",
+      "url": "https://www.udemy.com/course/selenium-real-time-examplesinterview-questions/"
+    },
+    {
+      "title": "Introduction to API Testing with Postman",
+      "url": "https://www.coursera.org/learn/api-testing-postman"
+    },
+    {
+      "title": "ISTQB Foundation Level Training",
+      "url": "https://www.istqb.org/"
+    }
+  ],
+  "projects": [
+    "Create test cases and execute them for a web application",
+    "Automate login functionality using Selenium",
+    "Perform end-to-end testing on a REST API using Postman",
+    "Design a test plan and bug report for a mobile app",
+    "Build a test automation framework using TestNG or PyTest"
+  ],
+  "certifications": [
+    "ISTQB Certified Tester – Foundation Level",
+    "Certified Software Test Engineer (CSTE)",
+    "Certified Selenium Professional",
+    "Postman API Tester Certification",
+    "Agile Tester Certification (ISTQB Extension)"
+  ],
+  "tools_and_soft_skills": {
+    "technical": [
+      "Selenium WebDriver",
+      "JUnit/TestNG/PyTest",
+      "Postman",
+      "JIRA/Bugzilla",
+      "Git & GitHub",
+      "CI/CD Tools (Jenkins)",
+      "SQL for Test Data Validation"
+    ],
+    "soft": [
+      "Attention to Detail",
+      "Critical Thinking",
+      "Communication Skills",
+      "Time Management",
+      "Team Collaboration",
+      "Curiosity and Persistence"
+    ]
+  },
+  "mentorship_and_community": [
+    "Join Ministry of Testing or TestGuild communities",
+    "Participate in Software Testing Stack Exchange",
+    "Follow industry experts like Angie Jones and Alan Richardson",
+    "Contribute to open-source QA projects",
+    "Attend testing conferences like TestBash and SeleniumConf",
+    "Join LinkedIn groups and Reddit QA communities"
+  ],
+  "weekly_plan": [
+    {
+      "week": 1,
+      "focus": "Manual Testing Fundamentals",
+      "tasks": [
+        "Learn SDLC and STLC models",
+        "Write simple test cases and test scenarios",
+        "Understand bug lifecycle and defect logging"
+      ]
+    },
+    {
+      "week": 2,
+      "focus": "Test Management and Reporting",
+      "tasks": [
+        "Use JIRA for test case and bug tracking",
+        "Write test reports and track test coverage",
+        "Practice exploratory and smoke testing"
+      ]
+    },
+    {
+      "week": 3,
+      "focus": "Introduction to Automation",
+      "tasks": [
+        "Install and configure Selenium WebDriver",
+        "Automate basic web tests",
+        "Understand locators and waits"
+      ]
+    },
+    {
+      "week": 4,
+      "focus": "API Testing",
+      "tasks": [
+        "Use Postman to test REST APIs",
+        "Write test cases for different API methods",
+        "Validate responses and status codes"
+      ]
+    },
+    {
+      "week": 5,
+      "focus": "Test Automation Frameworks",
+      "tasks": [
+        "Set up a framework using TestNG or PyTest",
+        "Organize test cases and test suites",
+        "Integrate with version control (GitHub)"
+      ]
+    },
+    {
+      "week": 6,
+      "focus": "CI/CD and Career Growth",
+      "tasks": [
+        "Integrate tests into Jenkins pipeline",
+        "Prepare for ISTQB or CSTE certification",
+        "Build your GitHub portfolio with test projects"
+      ]
+    }
+  ],
+  "related_roles": [
+    "Quality Assurance Engineer",
+    "Automation Test Engineer",
+    "DevOps Tester",
+    "Performance Tester",
+    "Test Analyst"
+  ],
+  "tips_and_motivation": [
+    "Always think like the end user — that’s your superpower",
+    "Document everything clearly — testers help prevent chaos",
+    "Start small with automation — even simple scripts are powerful",
+    "Stay up-to-date with tools and frameworks",
+    "Don't just find bugs, understand their root cause",
+    "Good testers collaborate deeply with devs — be their partner",
+    "Test beyond the happy path — edge cases matter"
+  ]
+}
