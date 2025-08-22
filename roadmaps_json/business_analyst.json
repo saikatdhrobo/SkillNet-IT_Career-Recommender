@@ -14,20 +14,20 @@
       "url": "https://www.coursera.org/specializations/business-analytics"
     },
     {
-      "title": "Business Analysis Fundamentals",
-      "url": "https://www.udemy.com/course/business-analysis-fundamentals/"
-    },
-    {
       "title": "Introduction to Business Analysis",
-      "url": "https://www.linkedin.com/learning/introduction-to-business-analysis"
+      "url": "https://www.coursera.org/learn/introduction-to-business-analysis"
     },
     {
-      "title": "BA Body of Knowledge (BABOK Guide)",
-      "url": "https://www.iiba.org/business-analysis-body-of-knowledge/"
+      "title": "Business Analysis Fundamentals : IIBA Endorsed",
+      "url": "https://www.udemy.com/course/business-analysis-ba/"
     },
     {
-      "title": "Agile Business Analysis",
+      "title": "Agile Business Analysis: Become an Agile Business Analyst",
       "url": "https://www.udemy.com/course/agile-business-analysis/"
+    },
+    {
+      "title": "Agile Business Analysis (11 IIBA PDUs)",
+      "url": "https://www.udemy.com/course/agile-business-analysis-study-guide/"
     }
   ],
   "projects": [
@@ -120,7 +120,7 @@
       "week": 6,
       "focus": "Case Studies & Interview Prep",
       "tasks": [
-        "Solve 1–2 case studies",
+        "Solve 1 to 2 case studies",
         "Prepare answers for behavioral and situational BA questions",
         "Review common BA tools and terminology"
       ]

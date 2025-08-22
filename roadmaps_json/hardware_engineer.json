@@ -15,19 +15,19 @@
     },
     {
       "title": "Digital Systems: From Logic Gates to Processors",
-      "url": "https://www.edx.org/course/digital-systems-from-logic-gates-to-processors"
+      "url": "https://www.coursera.org/learn/digital-systems"
     },
     {
-      "title": "PCB Design for Everyone",
-      "url": "https://www.udemy.com/course/pcb-design-for-everyone/"
+      "title": "PCB Design for Everyone (EasyEDA)",
+      "url": "https://www.udemy.com/course/pcb-design/"
     },
     {
       "title": "FPGA Computing Systems: Background Knowledge and Introductory Materials",
-      "url": "https://www.coursera.org/learn/fpga-computing-systems"
+      "url": "https://www.coursera.org/learn/fpga-intro"
     },
     {
-      "title": "Embedded Systems - Shape The World: Microcontroller Input/Output",
-      "url": "https://www.edx.org/course/embedded-systems-shape-the-world-microcontroller"
+      "title": "Embedded Systems: Shape The World: Microcontroller Input/Output",
+      "url": "https://www.edx.org/learn/embedded-systems/the-university-of-texas-at-austin-embedded-systems-shape-the-world-microcontroller-input-output"
     }
   ],
   "projects": [

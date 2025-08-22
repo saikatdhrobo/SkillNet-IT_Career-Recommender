@@ -10,7 +10,7 @@ from xhtml2pdf import pisa
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
-from resume_generator import ResumeGenerator
+from resume_builder import ResumeGenerator
 
 app = Flask(__name__)
 app.secret_key = 'your-secret-key-here'
@@ -63,6 +63,7 @@ role_interest_map = {
 }
 all_roles = list(set(sum(role_interest_map.values(), [])))
 
+
 def analyze_prediction(skill_values, skill_names):
     analysis = {
         'strengths': [],
@@ -84,13 +85,16 @@ def analyze_prediction(skill_values, skill_names):
 
     return analysis
 
+
 @app.route('/')
 def index():
     return render_template('index.html')
 
+
 @app.route('/skills')
 def skills_form():
     return render_template('skills_form.html', skills=SKILLS, skill_levels=SKILL_LEVELS)
+
 
 @app.route('/preview', methods=['POST'])
 def preview():
@@ -99,6 +103,7 @@ def preview():
         skill_key = skill.lower().replace(' ', '_')
         skill_data[skill] = int(request.form.get(skill_key, 0))
     return render_template('preview.html', skill_data=skill_data, skill_levels=SKILL_LEVELS)
+
 
 @app.route('/predict', methods=['POST'])
 def predict():
@@ -153,6 +158,7 @@ def predict():
 
     return render_template('result.html', predictions=predictions, analysis=analysis, skill_data=skill_data_dict)
 
+
 @app.route('/roadmap/<role>')
 def roadmap(role):
     try:
@@ -166,6 +172,7 @@ def roadmap(role):
     except Exception as e:
         return render_template('roadmap.html', roadmap=get_default_roadmap(role), role=role)
 
+
 @app.route('/roadmap_selector')
 def roadmap_selector():
     roadmaps = []
@@ -175,19 +182,23 @@ def roadmap_selector():
         for filename in os.listdir(roadmap_dir):
             if filename.endswith('.json'):
                 role_name = filename.replace('.json', '').replace('_', ' ').title()
+                with open(os.path.join(roadmap_dir, filename), 'r') as f:
+                    roadmap_data = json.load(f)
                 roadmaps.append({
                     'name': role_name,
                     'slug': filename.replace('.json', ''),
-                    'domain': get_domain_for_role(role_name)
+                    'domain': roadmap_data.get('domain', get_domain_for_role(role_name))
                 })
     else:
         roadmaps = get_default_roadmaps()
 
     return render_template('roadmap_selector.html', roadmaps=roadmaps)
 
+
 @app.route('/resume')
 def resume_form():
     return render_template('resume_form.html')
+
 
 @app.route('/generate_resume', methods=['POST'])
 def generate_resume():
@@ -210,25 +221,31 @@ def generate_resume():
         mimetype='application/pdf'
     )
 
+
 @app.route('/about')
 def about():
     return render_template('about.html')
+
 
 @app.route('/faq')
 def faq():
     return render_template('faq.html')
 
+
 @app.route('/contact')
 def contact():
     return render_template('contact.html')
+
 
 @app.route('/terms')
 def terms():
     return render_template('terms.html')
 
+
 @app.route('/disclaimer')
 def disclaimer():
     return render_template('disclaimer.html')
+
 
 def suggest_roles_from_interest(interest_text):
     interest = interest_text.lower()
@@ -246,9 +263,10 @@ def suggest_roles_from_interest(interest_text):
 
     return matched_roles
 
+
 def get_default_roadmaps():
     return [
-        {'name': 'AI ML Specialist', 'slug': 'ai_ml_specialist', 'domain': 'AI/ML'},
+        {'name': 'AI ML Specialist', 'slug': 'ai_ml_specialist', 'domain': 'AI ML'},
         {'name': 'API Specialist', 'slug': 'api_specialist', 'domain': 'Backend Development'},
         {'name': 'Application Support Engineer', 'slug': 'application_support_engineer', 'domain': 'Support'},
         {'name': 'Business Analyst', 'slug': 'business_analyst', 'domain': 'Business'},
@@ -267,9 +285,10 @@ def get_default_roadmaps():
         {'name': 'Technical Writer', 'slug': 'technical_writer', 'domain': 'Documentation'}
     ]
 
+
 def get_domain_for_role(role_name):
     domain_mapping = {
-        'AI ML Specialist': 'AI/ML',
+        'AI ML Specialist': 'AI ML',
         'API Specialist': 'Backend Development',
         'Application Support Engineer': 'Support',
         'Business Analyst': 'Business',
@@ -288,6 +307,7 @@ def get_domain_for_role(role_name):
         'Technical Writer': 'Documentation'
     }
     return domain_mapping.get(role_name, 'Technology')
+
 
 if __name__ == '__main__':
     app.run(debug=True)

@@ -10,23 +10,23 @@
   ],
   "learning_resources": [
     {
-      "title": "Technical Support Fundamentals",
+      "title": "Technical Support Fundamentals (Coursera)",
       "url": "https://www.coursera.org/learn/technical-support-fundamentals"
     },
     {
-      "title": "Application Support Engineering Guide",
-      "url": "https://www.udemy.com/course/application-support-engineering/"
+      "title": "Application Support Interview Questions Practice Test (Udemy)",
+      "url": "https://www.udemy.com/course/application-support-interview-questions/"
     },
     {
-      "title": "Linux Command Line Basics",
-      "url": "https://www.udemy.com/course/linux-command-line/"
+      "title": "Linux Command Line Basics (Udemy)",
+      "url": "https://www.udemy.com/course/linux-command-line-basics/"
     },
     {
-      "title": "Monitoring and Observability 101",
-      "url": "https://www.datadoghq.com/resources/ebooks/monitoring-101/"
+      "title": "Datadog Cloud Monitoring Quick Start Guide (eBook)",
+      "url": "https://www.ebooks.com/en-us/book/210303362/datadog-cloud-monitoring-quick-start-guide/thomas-kurian-theakanath/"
     },
     {
-      "title": "SQL for Beginners",
+      "title": "SQL for Beginners (Khan Academy)",
       "url": "https://www.khanacademy.org/computing/computer-programming/sql"
     }
   ],

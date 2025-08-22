@@ -10,24 +10,24 @@
   ],
   "learning_resources": [
     {
-      "title": "Computer Networking by Georgia Tech (Coursera)",
+      "title": "The Bits and Bytes of Computer Networking (Coursera: Google)",
       "url": "https://www.coursera.org/learn/computer-networking"
     },
     {
-      "title": "Cisco CCNA Networking Basics",
-      "url": "https://www.netacad.com/courses/packet-tracer"
+      "title": "Free Networking Basics (Cisco Networking Academy)",
+      "url": "https://www.netacad.com/courses/networking-basics"
     },
     {
-      "title": "Introduction to Networking (edX)",
-      "url": "https://www.edx.org/course/introduction-to-computer-networking"
+      "title": "Introduction to Packet Tracer (NetAcad)",
+      "url": "https://www.netacad.com/courses/packet-tracer/introduction-packet-tracer"
     },
     {
-      "title": "Network Security Fundamentals (Udemy)",
-      "url": "https://www.udemy.com/course/network-security-fundamentals/"
+      "title": "Software-Defined Networking (Coursera: Georgia Tech)",
+      "url": "https://www.coursera.org/learn/sdnetworking"
     },
     {
-      "title": "Networking Concepts (LinkedIn Learning)",
-      "url": "https://www.linkedin.com/learning/networking-foundations-networking-basics"
+      "title": "Introduction to Open-Source Networking Technologies (edX: Linux Foundation)",
+      "url": "https://www.edx.org/learn/computer-networking/the-linux-foundation-introduction-to-open-source-networking-technologies"
     }
   ],
   "projects": [

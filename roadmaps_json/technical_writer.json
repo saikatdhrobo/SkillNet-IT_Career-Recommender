@@ -10,23 +10,19 @@
   ],
   "learning_resources": [
     {
-      "title": "Technical Writing Courses",
-      "url": "https://www.coursera.org/specializations/technical-writing"
+      "title": "Technical Communication Specialization (Coursera)",
+      "url": "https://www.coursera.org/specializations/technical-communication"
     },
     {
-      "title": "Technical Writing for Developers",
+      "title": "Technical Writing for Developers (Google Developers)",
       "url": "https://developers.google.com/tech-writing"
     },
     {
-      "title": "API Technical Writing",
-      "url": "https://www.udemy.com/course/api-technical-writing/"
+      "title": "Writing in the Sciences (Stanford via Coursera)",
+      "url": "https://www.coursera.org/learn/sciwrite"
     },
     {
-      "title": "Writing in the Sciences (Stanford)",
-      "url": "https://online.stanford.edu/courses/som-y0010-writing-sciences"
-    },
-    {
-      "title": "Git and GitHub for Writers",
+      "title": "Git and GitHub for Writers (Udemy)",
       "url": "https://www.udemy.com/course/git-and-github-for-writers/"
     }
   ],
@@ -40,8 +36,8 @@
   "certifications": [
     "Certified Professional Technical Communicator (CPTC)",
     "Google Developer Technical Writing Certification",
-    "Udemy Certificate in API Technical Writing",
-    "Coursera Technical Writing Specialization",
+    "Udemy Certificate in Git and GitHub for Writers",
+    "Coursera Certificate for Writing in the Sciences",
     "Society for Technical Communication Membership"
   ],
   "tools_and_soft_skills": {

@@ -11,7 +11,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import joblib
 
-df = pd.read_csv("noisy_dataset.csv", header=None)
+df = pd.read_csv("clean_dataset.csv", header=None)
 X = df.iloc[:, :-1]
 y = df.iloc[:, -1]
 

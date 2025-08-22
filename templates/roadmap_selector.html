@@ -3,45 +3,92 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Explore Careers - IT Career Recommender</title>
+  <title>Explore Careers - SkillNet | IT Career Recommender System</title>
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  <style>
+    .filter-section {
+      text-align: center;
+      margin: 2rem 0;
+    }
+    .filter-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+    .filter-btn {
+      padding: 0.6rem 1.2rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      background: #f1f1f1;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+    .filter-btn:hover {
+      background: #e0e0e0;
+      transform: translateY(-2px);
+    }
+    .filter-btn.active {
+      background: #667eea;
+      color: white;
+    }
+    .career-card {
+      transition: transform 0.3s ease;
+    }
+    .career-card:hover {
+      transform: translateY(-5px);
+    }
+    .cta-section p {
+      margin-bottom: 1rem;
+    }
+  </style>
 </head>
 <body>
+  <!-- Navbar -->
   <nav class="navbar">
     <div class="nav-container">
-      <h1 class="nav-logo"><a href="/">Career Recommender</a></h1>
+      <h1 class="nav-logo"><a href="/">SkillNet</a></h1>
       <ul class="nav-menu">
         <li><a href="/">Home</a></li>
         <li><a href="/skills">Skills Assessment</a></li>
+        <li><a href="/faq">FAQ</a></li>
+        <li><a href="/contact">Contact</a></li>
       </ul>
     </div>
   </nav>
 
+  <!-- Main Content -->
   <main class="main-content">
     <div class="selector-container">
       <div class="selector-header">
         <h1>🌐 Explore IT Career Paths</h1>
-        <p>Discover detailed roadmaps for 17 IT careers. Filter by domain to find what fits you best.</p>
+        <p>Discover detailed roadmaps for 17 IT careers with <strong>SkillNet</strong>. Filter by domain to find what fits you best.</p>
       </div>
 
+      <!-- Filter Section -->
       <div class="filter-section">
         <h3>Filter by Domain:</h3>
         <div class="filter-buttons">
-          <button class="filter-btn active" data-domain="all">All Careers</button>
-          <button class="filter-btn" data-domain="AI/ML">AI/ML</button>
-          <button class="filter-btn" data-domain="Business">Business</button>
-          <button class="filter-btn" data-domain="Data Science">Data Science</button>
-          <button class="filter-btn" data-domain="Design">Design</button>
-          <button class="filter-btn" data-domain="Development">Development</button>
-          <button class="filter-btn" data-domain="Documentation">Documentation</button>
-          <button class="filter-btn" data-domain="Hardware">Hardware</button>
-          <button class="filter-btn" data-domain="Management">Management</button>
-          <button class="filter-btn" data-domain="Networking">Networking</button>
-          <button class="filter-btn" data-domain="Security">Security</button>
-          <button class="filter-btn" data-domain="Support">Support</button>
+          <button class="filter-btn active" data-domain="all">🌍 All Careers</button>
+          <button class="filter-btn" data-domain="AI/ML">🤖 AI/ML</button>
+          <button class="filter-btn" data-domain="Business">📈 Business</button>
+          <button class="filter-btn" data-domain="Data Science">📊 Data Science</button>
+          <button class="filter-btn" data-domain="Design">🎨 Design</button>
+          <button class="filter-btn" data-domain="Development">💻 Development</button>
+          <button class="filter-btn" data-domain="Documentation">📄 Documentation</button>
+          <button class="filter-btn" data-domain="Hardware">🧰 Hardware</button>
+          <button class="filter-btn" data-domain="Management">📋 Management</button>
+          <button class="filter-btn" data-domain="Networking">🌐 Networking</button>
+          <button class="filter-btn" data-domain="Security">🔒 Security</button>
+          <button class="filter-btn" data-domain="Support">🛠️ Support</button>
         </div>
       </div>
 
+      <!-- Careers Grid -->
       <div class="careers-grid" id="careersGrid">
         {% for roadmap in roadmaps %}
         <div class="career-card" data-domain="{{ roadmap.domain }}">
@@ -77,7 +124,7 @@
             <h3>{{ roadmap.name }}</h3>
             <p class="career-domain">{{ roadmap.domain }}</p>
             <p class="career-description">
-              Explore the roadmap to become a {{ roadmap.name }}.
+              Explore the roadmap to become a {{ roadmap.name }} with <strong>SkillNet</strong>.
             </p>
           </div>
           <div class="career-actions">
@@ -89,9 +136,10 @@
         {% endfor %}
       </div>
 
+      <!-- Call to Action -->
       <div class="cta-section">
         <h2>Not Sure Which Career is Right for You?</h2>
-        <p>Take our skills assessment to get personalized career recommendations.</p>
+        <p>Take the <strong>SkillNet Skills Assessment</strong> to get personalized career recommendations.</p>
         <a href="/skills" class="btn btn-primary btn-large">
           🧠 Take Skills Assessment
         </a>
@@ -99,41 +147,40 @@
     </div>
   </main>
 
+  <!-- Footer -->
   <footer class="footer">
     <div class="footer-content">
-      <p>&copy; 2024 IT Career Recommender. All rights reserved.</p>
+      <p>&copy; 2025 SkillNet - IT Career Recommender System. All rights reserved.</p>
     </div>
   </footer>
 
+  <!-- Filtering Script -->
   <script>
     const filterButtons = document.querySelectorAll('.filter-btn');
     const careerCards = document.querySelectorAll('.career-card');
+
+    // Normalize helper: lowercase + remove spaces + remove slashes
+    function normalizeDomain(domain) {
+      return domain.toLowerCase().replace(/\s|\/|\\/g, '');
+    }
 
     filterButtons.forEach(button => {
       button.addEventListener('click', function () {
         filterButtons.forEach(btn => btn.classList.remove('active'));
         this.classList.add('active');
 
-        const selectedDomain = this.dataset.domain;
+        const selectedDomain = normalizeDomain(this.dataset.domain);
 
         careerCards.forEach(card => {
-          if (selectedDomain === 'all' || card.dataset.domain === selectedDomain) {
+          const cardDomain = normalizeDomain(card.dataset.domain);
+
+          if (selectedDomain === 'all' || cardDomain === selectedDomain) {
             card.style.display = 'block';
             card.style.animation = 'fadeIn 0.3s ease-in';
           } else {
             card.style.display = 'none';
           }
         });
-      });
-    });
-
-    careerCards.forEach(card => {
-      card.addEventListener('mouseenter', function () {
-        this.style.transform = 'translateY(-5px)';
-      });
-
-      card.addEventListener('mouseleave', function () {
-        this.style.transform = 'translateY(0)';
       });
     });
   </script>

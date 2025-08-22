@@ -10,23 +10,23 @@
   ],
   "learning_resources": [
     {
-      "title": "Designing RESTful APIs",
-      "url": "https://www.coursera.org/learn/restful-apis"
+      "title": "Building RESTful APIs with Node.js and Express",
+      "url": "https://www.coursera.org/learn/restful-apis-with-node-and-express"
     },
     {
       "title": "API Development with Swagger and OpenAPI",
       "url": "https://www.udemy.com/course/api-development-swagger-openapi/"
     },
     {
-      "title": "Postman API Fundamentals",
-      "url": "https://learning.postman.com/student/path/5187"
+      "title": "Postman API Fundamentals Student Expert",
+      "url": "https://academy.postman.com/path/postman-api-fundamentals-student-expert"
     },
     {
       "title": "OAuth 2.0 Simplified",
       "url": "https://oauth.net/2/"
     },
     {
-      "title": "API Security Best Practices",
+      "title": "API Security Best Practices (Google Cloud API Design Guide)",
       "url": "https://cloud.google.com/apis/design"
     }
   ],
@@ -112,7 +112,7 @@
       "week": 5,
       "focus": "API Integration & Scaling",
       "tasks": [
-        "Integrate with 2–3 public APIs",
+        "Integrate with 2 to 3 public APIs",
         "Rate limiting and throttling strategies",
         "Handle pagination and error responses"
       ]

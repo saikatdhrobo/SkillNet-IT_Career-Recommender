@@ -10,24 +10,24 @@
   ],
   "learning_resources": [
     {
-      "title": "CS50's Introduction to Computer Science",
-      "url": "https://cs50.harvard.edu/x/"
+      "title": "CS50's Introduction to Computer Science (CS50x, Harvard, edX)",
+      "url": "https://pll.harvard.edu/course/cs50-introduction-computer-science"
     },
     {
-      "title": "Object-Oriented Programming in Java",
-      "url": "https://www.coursera.org/learn/object-oriented-java"
+      "title": "Object-Oriented Programming in Java (Specialization on Coursera)",
+      "url": "https://www.coursera.org/specializations/object-oriented-programming"
     },
     {
-      "title": "Data Structures and Algorithms Specialization",
-      "url": "https://www.coursera.org/specializations/data-structures-algorithms"
+      "title": "Git & GitHub Crash Course: From Beginner to Pro (Udemy)",
+      "url": "https://www.udemy.com/course/git-github-crash-course-from-beginner-to-pro/"
     },
     {
-      "title": "Git & GitHub Crash Course",
-      "url": "https://www.udemy.com/course/git-and-github-crash-course/"
+      "title": "Git & GitHub Masterclass for Beginners (Udemy)",
+      "url": "https://www.udemy.com/course/git-and-github-crash-course-creating-a-repository-from-scratch/"
     },
     {
-      "title": "The Complete Software Developer's Career Guide",
-      "url": "https://www.amazon.com/dp/0999081411"
+      "title": "Java Programming: Object Oriented Programming in Java (Coursera)",
+      "url": "https://www.coursera.org/learn/object-oriented-program-in-java"
     }
   ],
   "projects": [

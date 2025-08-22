@@ -3,41 +3,177 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IT Smart Career Recommender</title>
+    <title>SkillNet | IT Career Recommender System</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        /* ✅ Fix the white section */
+        body, html {
+            margin: 0;
+            padding: 0;
+            background: #4e54c8; /* fallback gradient color */
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            margin: 0; /* remove unwanted gap */
+        }
+
+        .hero-section h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-section p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+
+        .cta-buttons {
+            margin-top: 20px;
+        }
+
+        .cta-buttons .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 10px;
+        }
+
+        .btn-primary {
+            background: #38b000;
+            color: white;
+        }
+
+        .btn-secondary {
+            background: #495057;
+            color: white;
+        }
+
+        /* ✅ Remove white gap above hero */
+        .main-content {
+            padding: 0;
+            margin: 0;
+        }
+
+        /* Features Section */
+        .features-section {
+            padding: 60px 20px;
+            background: #f8f9fa;
+            text-align: center;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        .footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .footer-links a {
+            color: #bbb;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        /* News Ticker */
+        .news-ticker {
+            background: #222;
+            color: #fff;
+            padding: 10px;
+            font-weight: 500;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+
+        .ticker-content {
+            display: inline-block;
+            padding-left: 100%;
+            animation: ticker 25s linear infinite;
+        }
+
+        @keyframes ticker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+    </style>
 </head>
 <body>
+    <!-- Navbar -->
     <nav class="navbar">
         <div class="nav-container">
-            <h1 class="nav-logo">Career Recommender</h1>
+            <h1 class="nav-logo">SkillNet</h1>
             <ul class="nav-menu">
-                <li><a href="/">Home</a></li>
+                <li><a href="/" class="active">Home</a></li>
                 <li><a href="/roadmap_selector">Explore Careers</a></li>
                 <li><a href="/about">About</a></li>
+                <li><a href="/faq">FAQ</a></li>
                 <li><a href="/contact">Contact</a></li>
             </ul>
         </div>
     </nav>
 
+    <!-- ✅ News Ticker Section -->
+    <div class="news-ticker">
+        <div class="ticker-content">
+            🚨 Latest Update: SkillNet AI-powered Career Recommender just got smarter! | 
+            📢 New Feature: Resume Builder is now live! | 
+            🎯 Explore personalized IT career roadmaps today! | 
+            💡 Tip: Update your skills to get better recommendations!
+        </div>
+    </div>
+
+    <!-- Main Content -->
     <main class="main-content">
+        <!-- ✅ Hero section now touches ticker directly -->
         <div class="hero-section">
             <div class="hero-content">
-                <h1>🚀 Discover Your Perfect IT Career Path</h1>
-                <p>Get personalized career recommendations based on your skills and interests. Our AI-powered system analyzes your abilities and suggests the best IT career paths for you.</p>
+                <h1>Discover Your Perfect IT Career Path with SkillNet</h1>
+                <p><strong>SkillNet</strong> helps you unlock your potential by providing personalized career recommendations based on your skills and interests. Our AI-powered system analyzes your abilities and suggests the best IT career paths for you.</p>
                 
                 <div class="cta-buttons">
                     <a href="/skills" class="btn btn-primary">
-                        🧠 Get Skill-Based Recommendation
+                        Get Skill-Based Recommendation
                     </a>
                     <a href="/roadmap_selector" class="btn btn-secondary">
-                        🗺️ Explore Career Roadmaps
+                        Explore Career Roadmaps
                     </a>
                 </div>
             </div>
         </div>
 
+        <!-- Features Section -->
         <div class="features-section">
-            <h2>Why Choose Our Career Recommender?</h2>
+            <h2>Why Choose SkillNet?</h2>
             <div class="features-grid">
                 <div class="feature-card">
                     <div class="feature-icon">🎯</div>
@@ -63,6 +199,7 @@
         </div>
     </main>
 
+    <!-- Footer -->
     <footer class="footer">
         <div class="footer-content">
             <div class="footer-links">
@@ -72,10 +209,11 @@
                 <a href="/disclaimer">Disclaimer</a>
                 <a href="/contact">Contact</a>
             </div>
-            <p>&copy; 2024 IT Career Recommender. All rights reserved.</p>
+            <p>&copy; 2025 SkillNet - IT Career Recommender System. All rights reserved.</p>
         </div>
     </footer>
 
+    <!-- Scripts -->
     <script src="{{ url_for('static', filename='script.js') }}"></script>
 </body>
 </html>

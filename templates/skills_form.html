@@ -3,25 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Skills Assessment - IT Career Recommender</title>
+    <title>Skills Assessment - SkillNet | IT Career Recommender System</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        /* Footer link styling */
+        .footer-content a {
+            color: white;
+            text-decoration: none;
+            margin: 0 5px;
+            transition: color 0.3s ease;
+        }
+        .footer-content a:hover {
+            color: #ffd700; /* gold hover effect */
+        }
+    </style>
 </head>
 <body>
+    <!-- Navbar -->
     <nav class="navbar">
         <div class="nav-container">
-            <h1 class="nav-logo"><a href="/">Career Recommender</a></h1>
+            <h1 class="nav-logo"><a href="/">SkillNet</a></h1>
             <ul class="nav-menu">
                 <li><a href="/">Home</a></li>
                 <li><a href="/roadmap_selector">Explore Careers</a></li>
                 <li><a href="/about">About</a></li>
+                <li><a href="/contact">Contact</a></li>
             </ul>
         </div>
     </nav>
 
+    <!-- Main Content -->
     <main class="main-content">
         <div class="form-container">
             <h1>🧠 Skills Assessment</h1>
-            <p>Rate your proficiency level in each skill area. Be honest about your current abilities to get the most accurate career recommendations.</p>
+            <p>
+                Rate your proficiency level in each skill area. 
+                Be honest about your current abilities to get the most accurate career recommendations from <strong>SkillNet</strong>.
+            </p>
             
             <form id="skillsForm" method="POST" action="/preview">
                 <div class="skills-grid">
@@ -50,12 +68,20 @@
         </div>
     </main>
 
+    <!-- Footer -->
     <footer class="footer">
         <div class="footer-content">
-            <p>&copy; 2024 IT Career Recommender. All rights reserved.</p>
+            <p>&copy; 2025 SkillNet - IT Career Recommender System. All rights reserved.</p>
+            <div>
+                <a href="/faq">FAQ</a> | 
+                <a href="/terms">Terms</a> | 
+                <a href="/disclaimer">Disclaimer</a> | 
+                <a href="/contact">Contact</a>
+            </div>
         </div>
     </footer>
 
+    <!-- Scripts -->
     <script>
         function fillRandomSkills() {
             const selects = document.querySelectorAll('select');

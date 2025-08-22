@@ -18,16 +18,16 @@
       "url": "https://www.coursera.org/learn/database-management"
     },
     {
-      "title": "Relational Database Design",
+      "title": "Relational Database Design (Udemy)",
       "url": "https://www.udemy.com/course/database-design/"
     },
     {
-      "title": "Oracle DBA Learning Path",
-      "url": "https://learn.oracle.com/ols/home"
+      "title": "Oracle University Learning Paths (DBA paths included)",
+      "url": "https://education.oracle.com/learning-paths"
     },
     {
-      "title": "Microsoft SQL Server Tutorials",
-      "url": "https://learn.microsoft.com/en-us/sql/sql-server/"
+      "title": "Microsoft SQL Server Documentation & Tutorials",
+      "url": "https://learn.microsoft.com/en-us/sql/?view=sql-server-ver17"
     }
   ],
   "projects": [
@@ -41,7 +41,7 @@
     "Oracle Database Administrator Certified Associate (OCA)",
     "Microsoft Certified: Azure Database Administrator Associate",
     "Google Cloud Certified: Professional Data Engineer",
-    "AWS Certified Database – Specialty",
+    "AWS Certified Database Specialty",
     "IBM Certified Database Administrator"
   ],
   "tools_and_soft_skills": {

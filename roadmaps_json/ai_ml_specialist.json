@@ -1,5 +1,6 @@
 {
-  "role": "AI/ML Specialist",
+  "role": "AI ML Specialist",
+  "domain": "AI/ML",
   "top_skills": [
     "Machine Learning Algorithms",
     "Deep Learning and Neural Networks",
@@ -39,7 +40,7 @@
   ],
   "certifications": [
     "TensorFlow Developer Certificate",
-    "AWS Certified Machine Learning – Specialty",
+    "AWS Certified Machine Learning",
     "IBM Machine Learning Professional Certificate",
     "Google Professional ML Engineer",
     "Microsoft Certified: Azure AI Engineer Associate"
@@ -69,7 +70,7 @@
     "Follow top ML researchers on Twitter and LinkedIn",
     "Contribute to open-source ML projects on GitHub",
     "Participate in online competitions (e.g., Kaggle)",
-    "Attend AI/ML meetups, webinars, and conferences",
+    "Attend AI ML meetups, webinars, and conferences",
     "Engage in peer model reviews and code sharing"
   ],
   "weekly_plan": [

@@ -1,106 +1,142 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - IT Career Recommender</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - SkillNet | IT Career Recommender System</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <!-- Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    .contact-section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 2rem;
+      text-align: center;
+    }
+    .contact-section h1 {
+      margin-bottom: 0.5rem;
+    }
+    .contact-section p {
+      margin-bottom: 2rem;
+      color: #555;
+    }
+    .contact-methods {
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+    .contact-card {
+      flex: 1 1 250px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 1.5rem;
+      transition: transform 0.3s, box-shadow 0.3s;
+      background: #fafafa;
+    }
+    .contact-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .contact-card i {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+      color: #0077cc;
+    }
+    .contact-card h3 {
+      margin: 0.5rem 0;
+      font-size: 1.1rem;
+    }
+    .no-underline {
+      text-decoration: none;
+      color: #0077cc;
+      font-weight: 500;
+    }
+    .no-underline:hover {
+      color: #0056a3;
+    }
+    .social-icons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 1rem;
+    }
+    .social-icons a {
+      font-size: 2rem;
+      transition: transform 0.3s, opacity 0.3s;
+    }
+    .social-icons a.facebook { color: #1877f2; }
+    .social-icons a.linkedin { color: #0a66c2; }
+    .social-icons a.github { color: #333; }
+    .social-icons a:hover { transform: scale(1.2); opacity: 0.8; }
+
+    .map-container {
+      margin: 3rem 0;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+  </style>
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <h1 class="nav-logo"><a href="/">Career Recommender</a></h1>
-            <ul class="nav-menu">
-                <li><a href="/">Home</a></li>
-                <li><a href="/about">About</a></li>
-            </ul>
-        </div>
-    </nav>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <h1 class="nav-logo"><a href="/">SkillNet</a></h1>
+      <ul class="nav-menu">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/faq">FAQ</a></li>
+        <li><a href="/contact" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
 
-    <main class="main-content">
-        <div class="page-container">
-            <h1>Contact Us</h1>
-            
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h2>Get in Touch</h2>
-                    <p>Have questions about your career path or need help with the platform? We're here to help!</p>
-                    
-                    <div class="contact-methods">
-                        <div class="contact-method">
-                            <div class="contact-icon">📧</div>
-                            <div class="contact-details">
-                                <h3>Email</h3>
-                                <p>support@careerrecommender.com</p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-method">
-                            <div class="contact-icon">💬</div>
-                            <div class="contact-details">
-                                <h3>Live Chat</h3>
-                                <p>Available 9 AM - 5 PM EST</p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-method">
-                            <div class="contact-icon">📱</div>
-                            <div class="contact-details">
-                                <h3>Social Media</h3>
-                                <p>Follow us for career tips and updates</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="contact-form-container">
-                    <h2>Send us a Message</h2>
-                    <form class="contact-form">
-                        <div class="form-group">
-                            <label for="contact-name">Name</label>
-                            <input type="text" id="contact-name" name="name" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="contact-email">Email</label>
-                            <input type="email" id="contact-email" name="email" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="contact-subject">Subject</label>
-                            <select id="contact-subject" name="subject" required>
-                                <option value="">Select a topic</option>
-                                <option value="general">General Inquiry</option>
-                                <option value="technical">Technical Support</option>
-                                <option value="career">Career Guidance</option>
-                                <option value="feedback">Feedback</option>
-                            </select>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="contact-message">Message</label>
-                            <textarea id="contact-message" name="message" rows="5" required></textarea>
-                        </div>
-                        
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </main>
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="contact-section">
+      <h1>Contact Us</h1>
+      <p>Have questions about your career path or the <strong>SkillNet: IT Career Recommender System</strong>? Reach out — we’d love to hear from you!</p>
 
-    <footer class="footer">
-        <div class="footer-content">
-            <p>&copy; 2024 IT Career Recommender. All rights reserved.</p>
+      <!-- Contact Methods -->
+      <div class="contact-methods">
+        <div class="contact-card">
+          <i class="fas fa-envelope"></i>
+          <h3>Email</h3>
+          <p>
+            <a href="mailto:2001022@iot.bdu.ac.bd" class="no-underline">2001022@iot.bdu.ac.bd</a><br>
+            <a href="mailto:2001017@iot.bdu.ac.bd" class="no-underline">2001017@iot.bdu.ac.bd</a>
+          </p>
         </div>
-    </footer>
 
-    <script>
-        document.querySelector('.contact-form').addEventListener('submit', function(e) {
-            e.preventDefault();
-            alert('Thank you for your message! We\'ll get back to you within 24 hours.');
-            this.reset();
-        });
-    </script>
+        <div class="contact-card">
+          <i class="fas fa-share-alt"></i>
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a href="https://www.facebook.com/jsd.saikat.dhrobo/" target="_blank" class="facebook"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.linkedin.com/in/jakaria-saikat-dhrobo/" target="_blank" class="linkedin"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/saikatdhrobo" target="_blank" class="github"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Google Maps -->
+      <h2>Our Location</h2>
+      <div class="map-container">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.342993694049!2d90.22015611544312!3d24.065003077268232!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755e3c0b35bc8cb%3A0x77017dcc8776080c!2sBangladesh%20Digital%20University%20-%20BDU(Admin%20Building)!5e0!3m2!1sen!2sbd!4v1734547890123!5m2!1sen!2sbd" 
+          width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2025 SkillNet - IT Career Recommender System. All rights reserved.</p>
+    </div>
+  </footer>
 </body>
 </html>

@@ -3,27 +3,38 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Skills Preview - IT Career Recommender</title>
+    <title>Skills Preview - SkillNet | IT Career Recommender System</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
+    <!-- Navbar -->
     <nav class="navbar">
         <div class="nav-container">
-            <h1 class="nav-logo"><a href="/">Career Recommender</a></h1>
+            <h1 class="nav-logo"><a href="/">SkillNet</a></h1>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/roadmap_selector">Explore Careers</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/faq">FAQ</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
         </div>
     </nav>
 
+    <!-- Main Content -->
     <main class="main-content">
         <div class="preview-container">
             <h1>📊 Skills Assessment Preview</h1>
-            <p>Review your skill levels below. If everything looks correct, proceed to get your career recommendations.</p>
+            <p>Review your skill levels below. If everything looks correct, proceed to get your personalized career recommendations with <strong>SkillNet</strong>.</p>
             
             <div class="preview-content">
+                <!-- Radar Chart -->
                 <div class="skills-chart-container">
                     <canvas id="skillsChart"></canvas>
                 </div>
                 
+                <!-- Skill Table -->
                 <div class="skills-table">
                     <h3>Your Skill Levels</h3>
                     <table>
@@ -47,6 +58,7 @@
                 </div>
             </div>
             
+            <!-- Form -->
             <form method="POST" action="/predict">
                 {% for skill, level in skill_data.items() %}
                 <input type="hidden" name="{{ skill.lower().replace(' ', '_') }}" value="{{ level }}" />
@@ -62,6 +74,14 @@
         </div>
     </main>
 
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 SkillNet - IT Career Recommender System. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Chart.js Script -->
     <script>
         const ctx = document.getElementById('skillsChart').getContext('2d');
         const skillData = {{ skill_data | tojson }};
@@ -100,7 +120,8 @@
             }
         });
 
-        document.querySelector('form').addEventListener('submit', function(e) {
+        // Button Loading Effect
+        document.querySelector('form').addEventListener('submit', function() {
             const predictBtn = document.getElementById('predictBtn');
             predictBtn.innerHTML = '<span class="spinner"></span> Analyzing Skills...';
             predictBtn.disabled = true;

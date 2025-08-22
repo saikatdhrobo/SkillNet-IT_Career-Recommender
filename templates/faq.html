@@ -3,20 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FAQ - IT Career Recommender</title>
+    <title>FAQ - SkillNet | IT Career Recommender System</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
+    <!-- Navbar -->
     <nav class="navbar">
         <div class="nav-container">
-            <h1 class="nav-logo"><a href="/">Career Recommender</a></h1>
+            <h1 class="nav-logo"><a href="/">SkillNet</a></h1>
             <ul class="nav-menu">
                 <li><a href="/">Home</a></li>
                 <li><a href="/about">About</a></li>
+                <li><a href="/faq" class="active">FAQ</a></li>
+                <li><a href="/contact">Contact</a></li>
             </ul>
         </div>
     </nav>
 
+    <!-- Main Content -->
     <main class="main-content">
         <div class="page-container">
             <h1>Frequently Asked Questions</h1>
@@ -28,7 +32,7 @@
                         <span class="faq-toggle">+</span>
                     </div>
                     <div class="faq-answer">
-                        <p>Our AI model is trained on industry data and considers multiple factors including your skill levels, market demand, and career progression paths. While recommendations are highly accurate, they should be used as guidance alongside your personal interests and career goals.</p>
+                        <p><strong>SkillNet’s IT Career Recommender System</strong> is trained on industry data and considers multiple factors including your skill levels, market demand, and career progression paths. While recommendations are highly accurate, they should be used as guidance alongside your personal interests and career goals.</p>
                     </div>
                 </div>
                 
@@ -58,7 +62,7 @@
                         <span class="faq-toggle">+</span>
                     </div>
                     <div class="faq-answer">
-                        <p>Absolutely. We take data privacy seriously. Your assessment results and personal information are not stored permanently on our servers and are only used to generate your recommendations.</p>
+                        <p>Absolutely. At <strong>SkillNet</strong>, we take data privacy seriously. Your assessment results and personal information are not stored permanently on our servers and are only used to generate your recommendations.</p>
                     </div>
                 </div>
                 
@@ -68,7 +72,7 @@
                         <span class="faq-toggle">+</span>
                     </div>
                     <div class="faq-answer">
-                        <p>Not at all! Our tool is designed for people at all skill levels, from complete beginners to experienced professionals. The assessment covers various IT domains beyond just programming.</p>
+                        <p>Not at all! <strong>SkillNet</strong> is designed for people at all skill levels, from complete beginners to experienced professionals. The assessment covers various IT domains beyond just programming.</p>
                     </div>
                 </div>
                 
@@ -78,7 +82,7 @@
                         <span class="faq-toggle">+</span>
                     </div>
                     <div class="faq-answer">
-                        <p>Yes! You can export your career recommendations as a JSON file and generate a PDF learning plan. You can also build and download a professional resume based on your target career.</p>
+                        <p>Yes! You can generate a personalized PDF learning plan, download your complete career roadmap as a PDF, and also build and download a professional resume based on your target career.</p>
                     </div>
                 </div>
                 
@@ -95,12 +99,14 @@
         </div>
     </main>
 
+    <!-- Footer -->
     <footer class="footer">
         <div class="footer-content">
-            <p>&copy; 2024 IT Career Recommender. All rights reserved.</p>
+            <p>&copy; 2025 SkillNet - IT Career Recommender System. All rights reserved.</p>
         </div>
     </footer>
 
+    <!-- FAQ Toggle Script -->
     <script>
         // FAQ toggle functionality
         document.querySelectorAll('.faq-question').forEach(question => {

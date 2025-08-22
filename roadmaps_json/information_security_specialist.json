@@ -10,23 +10,23 @@
   ],
   "learning_resources": [
     {
-      "title": "Introduction to Cyber Security Specialization",
+      "title": "Introduction to Cyber Security Specialization (Coursera, NYU)",
       "url": "https://www.coursera.org/specializations/intro-cyber-security"
     },
     {
-      "title": "Cybersecurity for Business",
-      "url": "https://www.edx.org/course/cybersecurity-for-business"
+      "title": "CS50's Introduction to Cybersecurity (edX, HarvardX)",
+      "url": "https://www.edx.org/learn/cybersecurity/harvard-university-cs50-s-introduction-to-cybersecurity"
     },
     {
-      "title": "The Complete Cyber Security Course: Hackers Exposed!",
-      "url": "https://www.udemy.com/course/the-complete-cyber-security-course/"
+      "title": "Cybersecurity Foundations Specialization (Coursera, Infosec)",
+      "url": "https://www.coursera.org/specializations/cybersecurity-foundations"
     },
     {
-      "title": "CompTIA Security+ Learning Path",
-      "url": "https://www.linkedin.com/learning/paths/prepare-for-the-comptia-security-plus-sy0-601-exam"
+      "title": "Cybersecurity Compliance and Framework (edX, IBM)",
+      "url": "https://www.edx.org/learn/cybersecurity/ibm-cybersecurity-compliance-and-system-administration"
     },
     {
-      "title": "OWASP Top 10 Explained",
+      "title": "OWASP Top Ten (OWASP Foundation)",
       "url": "https://owasp.org/www-project-top-ten/"
     }
   ],
