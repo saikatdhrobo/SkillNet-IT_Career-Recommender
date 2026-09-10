@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ role }} Roadmap - SkillNet | IT Career Recommender System</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  <style>
+    /* Tabs */
+    .tabs {
+      display: flex;
+      justify-content: center;
+      margin: 2rem 0;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      background: #e9ecef;
+      transition: background 0.3s ease;
+    }
+    .tab-btn.active {
+      background: #667eea;
+      color: white;
+    }
+    .tab-content {
+      display: none;
+      animation: fadeIn 0.4s ease;
+    }
+    .tab-content.active {
+      display: block;
+    }
+    @keyframes fadeIn {
+      from {opacity:0; transform: translateY(10px);}
+      to {opacity:1; transform: translateY(0);}
+    }
+
+    /* Roadmap Stages */
+    .stage-card {
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    .stage-COMPLETED {
+      background-color: #e8f5e9;
+      border-left: 5px solid #2e7d32;
+    }
+    .stage-RECOMMENDED {
+      background-color: #e3f2fd;
+      border-left: 5px solid #1565c0;
+    }
+    .stage-LOCKED {
+      background-color: #ffebee;
+      border-left: 5px solid #c62828;
+      opacity: 0.8;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 50px;
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+    footer a {
+      color: #bbb;
+      margin: 0 8px;
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <h1 class="nav-logo"><a href="/">SkillNet</a></h1>
+      <ul class="nav-menu">
+        <li><a href="/roadmap_selector">← All Careers</a></li>
+        <li><a href="/skills">Skills Assessment</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="roadmap-container">
+      <div class="roadmap-header">
+        <h1>🗺️ Personalized {{ role }} Roadmap</h1>
+        <p>This roadmap is dynamically generated based on your current skill profile. We have prioritized exactly what you need to learn next.</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="tab1">🚀 Recommended Learning Path</button>
+        <button class="tab-btn" data-tab="tab2">✅ Completed Skills</button>
+        <button class="tab-btn" data-tab="tab3">🔒 Locked Skills</button>
+      </div>
+
+      <!-- Tab 1: Recommended -->
+      <div id="tab1" class="tab-content active">
+        <div class="roadmap-section">
+          <h2>Your Priority Tasks</h2>
+          {% set ns_rec = namespace(found=false) %}
+          {% for stage in roadmap.stages %}
+            {% if stage.status == "RECOMMENDED" %}
+            {% set ns_rec.found = true %}
+            <div class="stage-card stage-RECOMMENDED">
+              <div style="display: flex; justify-content: space-between; align-items: center;">
+                <h3>Step {{ stage.priority }}: {{ stage.skill }}</h3>
+                <span style="background: #1565c0; color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8em; font-weight: bold;">
+                  Ready to Learn
+                </span>
+              </div>
+              <p style="margin-top: 10px; font-weight: bold;">Learning Tasks:</p>
+              <ul style="margin-top: 5px; padding-left: 20px; color: #333;">
+                {% for task in stage.learning_tasks %}
+                <li style="margin-bottom: 5px;">
+                    <label>
+                        <input type="checkbox" id="task-{{ stage.skill | replace(' ', '_') }}-{{ loop.index }}" />
+                        {{ task }}
+                    </label>
+                </li>
+                {% endfor %}
+              </ul>
+            </div>
+            {% endif %}
+          {% endfor %}
+          {% if not ns_rec.found %}
+            <div style="background: #fafafa; padding: 20px; text-align: center; border-radius: 8px; border: 1px dashed #ccc; color: #666;">
+              <p>You have mastered all necessary skills for this role! Excellent work.</p>
+            </div>
+          {% endif %}
+        </div>
+      </div>
+
+      <!-- Tab 2: Completed -->
+      <div id="tab2" class="tab-content">
+        <div class="roadmap-section">
+          <h2>Skills You Already Possess</h2>
+          {% set ns_comp = namespace(found=false) %}
+          {% for stage in roadmap.stages %}
+            {% if stage.status == "COMPLETED" %}
+            {% set ns_comp.found = true %}
+            <div class="stage-card stage-COMPLETED">
+              <div style="display: flex; justify-content: space-between; align-items: center;">
+                <h3>{{ stage.skill }}</h3>
+                <span style="background: #2e7d32; color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8em; font-weight: bold;">
+                  Proficient
+                </span>
+              </div>
+            </div>
+            {% endif %}
+          {% endfor %}
+          {% if not ns_comp.found %}
+            <div style="background: #fafafa; padding: 20px; text-align: center; border-radius: 8px; border: 1px dashed #ccc; color: #666;">
+              <p>No skills completed yet. Keep learning and updating your profile!</p>
+            </div>
+          {% endif %}
+        </div>
+      </div>
+
+      <!-- Tab 3: Locked -->
+      <div id="tab3" class="tab-content">
+        <div class="roadmap-section">
+          <h2>Advanced Skills (Missing Prerequisites)</h2>
+          {% set ns_lock = namespace(found=false) %}
+          {% for stage in roadmap.stages %}
+            {% if stage.status == "LOCKED" %}
+            {% set ns_lock.found = true %}
+            <div class="stage-card stage-LOCKED">
+              <div style="display: flex; justify-content: space-between; align-items: center;">
+                <h3 style="color: #c62828;">🔒 {{ stage.skill }}</h3>
+              </div>
+              <p style="margin-top: 10px; font-weight: bold; color: #c62828;">You must first learn:</p>
+              <ul style="margin-top: 5px; padding-left: 20px; color: #333;">
+                {% for prereq in stage.missing_prerequisites %}
+                <li style="margin-bottom: 5px; font-weight: bold;">{{ prereq }}</li>
+                {% endfor %}
+              </ul>
+            </div>
+            {% endif %}
+          {% endfor %}
+          {% if not ns_lock.found %}
+            <div style="background: #fafafa; padding: 20px; text-align: center; border-radius: 8px; border: 1px dashed #ccc; color: #666;">
+              <p>Great! You have no locked skills holding you back.</p>
+            </div>
+          {% endif %}
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="roadmap-actions">
+        <a href="/resume" class="btn btn-primary">📄 Now Build Your Resume</a>
+        <button onclick="window.print()" class="btn btn-secondary">🖨️ Print Roadmap</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 SkillNet - IT Career Recommender System. All rights reserved.</p>
+    <div>
+      <a href="/about">About</a> | 
+      <a href="/faq">FAQ</a> | 
+      <a href="/terms">Terms</a> | 
+      <a href="/disclaimer">Disclaimer</a> | 
+      <a href="/contact">Contact</a>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Save checkbox states
+    document.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+      const key = `roadmap_personalized_${cb.id}`;
+      cb.checked = localStorage.getItem(key) === 'true';
+      cb.addEventListener('change', function() {
+        localStorage.setItem(key, this.checked);
+      });
+    });
+
+    // Tabs
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const tabContents = document.querySelectorAll('.tab-content');
+    tabButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabButtons.forEach(b => b.classList.remove('active'));
+        tabContents.forEach(c => c.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

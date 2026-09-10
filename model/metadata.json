@@ -1,0 +1,49 @@
+{
+    "model_version": "1.0",
+    "training_timestamp": "2026-09-10T10:46:08.957221",
+    "feature_names": [
+        "Database Fundamentals",
+        "Computer Architecture",
+        "Distributed Computing Systems",
+        "Cyber Security",
+        "Networking",
+        "Software Development",
+        "Programming Skills",
+        "Project Management",
+        "Computer Forensics Fundamentals",
+        "Technical Communication",
+        "AI ML",
+        "Software Engineering",
+        "Business Analysis",
+        "Communication Skills",
+        "Data Science",
+        "Troubleshooting Skills",
+        "Graphics Designing"
+    ],
+    "target_classes": [
+        "AI ML Specialist",
+        "API Specialist",
+        "Application Support Engineer",
+        "Business Analyst",
+        "Customer Service Executive",
+        "Cyber Security Specialist",
+        "Data Scientist",
+        "Database Administrator",
+        "Graphics Designer",
+        "Hardware Engineer",
+        "Helpdesk Engineer",
+        "Information Security Specialist",
+        "Networking Engineer",
+        "Project Manager",
+        "Software Developer",
+        "Software tester",
+        "Technical Writer"
+    ],
+    "evaluation_metrics": {
+        "accuracy": 0.9433551198257081,
+        "f1_macro": 0.9432514434230174,
+        "f1_weighted": 0.9432514434230174,
+        "top3_accuracy": 0.9945533769063181,
+        "top5_accuracy": 0.9961873638344226
+    }
+}

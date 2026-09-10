@@ -165,7 +165,7 @@
         <h1>📄 Resume Builder</h1>
         <p>Fill in your details and generate a professional resume with <strong>SkillNet</strong>.</p>
       </div>
-      <form class="resume-form">
+      <form class="resume-form" method="POST">
         <div class="form-grid">
           <div class="form-section">
             <h3>Personal Information</h3>
@@ -179,10 +179,20 @@
           </div>
 
           <div class="form-section">
-            <h3>Objective</h3>
+            <h3>Objective & Target Career</h3>
             <textarea name="objective"></textarea>
-            <h3>Interests</h3>
-            <textarea name="interests"></textarea>
+            
+            <h3>Target Career (For Analysis)</h3>
+            <select name="target_career" style="width: 100%; padding: 7px 9px; margin-bottom: 0.6rem; border: 1px solid #ccc; border-radius: 5px;">
+              <option value="">Auto-detect from resume</option>
+              <option value="Data Scientist">Data Scientist</option>
+              <option value="AI ML Specialist">AI ML Specialist</option>
+              <option value="Software Developer">Software Developer</option>
+              <option value="Backend Developer">Backend Developer</option>
+              <option value="Cyber Security Specialist">Cyber Security Specialist</option>
+              <option value="Project Manager">Project Manager</option>
+            </select>
+            
             <h3>Skills</h3>
             <textarea name="skills"></textarea>
           </div>
@@ -218,7 +228,8 @@
 
           <div class="resume-actions">
             <button type="button" class="btn btn-secondary" onclick="fillSample()">📝 Fill Sample</button>
-            <button type="button" class="btn btn-primary" onclick="toggleView()">📄 Preview Resume</button>
+            <button type="submit" formaction="/generate_resume" class="btn btn-primary">📄 Generate PDF Resume</button>
+            <button type="submit" formaction="/analyze_resume" class="btn btn-primary" style="background-color: #2e7d32;">🧠 Analyze Resume (AI)</button>
           </div>
         </div>
       </form>
